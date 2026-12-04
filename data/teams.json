@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03T07:01:31+00:00",
+  "updated": "2026-12-04T07:51:04+00:00",
   "season": 2026,
   "leaguePPG": 112.7,
   "error": null,
   "oddsError": null,
-  "gameCount": 7,
+  "gameCount": 4,
   "model": {
     "DET": {
       "gp": 21,
@@ -49,11 +49,11 @@
       "oppg": 110.7
     },
     "MIA": {
-      "gp": 20,
-      "pf": 2372,
-      "pa": 2346,
-      "ppg": 118.6,
-      "oppg": 117.3
+      "gp": 21,
+      "pf": 2497,
+      "pa": 2467,
+      "ppg": 118.9,
+      "oppg": 117.5
     },
     "MIN": {
       "gp": 23,
@@ -91,11 +91,11 @@
       "oppg": 112.2
     },
     "WAS": {
-      "gp": 21,
-      "pf": 2296,
-      "pa": 2439,
-      "ppg": 109.3,
-      "oppg": 116.1
+      "gp": 22,
+      "pf": 2417,
+      "pa": 2564,
+      "ppg": 109.9,
+      "oppg": 116.5
     },
     "MIL": {
       "gp": 23,
@@ -126,11 +126,11 @@
       "oppg": 111.5
     },
     "CHI": {
-      "gp": 20,
-      "pf": 2326,
-      "pa": 2430,
-      "ppg": 116.3,
-      "oppg": 121.5
+      "gp": 21,
+      "pf": 2430,
+      "pa": 2546,
+      "ppg": 115.7,
+      "oppg": 121.2
     },
     "MEM": {
       "gp": 23,
@@ -140,11 +140,11 @@
       "oppg": 109.3
     },
     "UTA": {
-      "gp": 22,
-      "pf": 2382,
-      "pa": 2527,
+      "gp": 23,
+      "pf": 2491,
+      "pa": 2645,
       "ppg": 108.3,
-      "oppg": 114.9
+      "oppg": 115.0
     },
     "NOP": {
       "gp": 23,
@@ -175,11 +175,11 @@
       "oppg": 112.0
     },
     "POR": {
-      "gp": 21,
-      "pf": 2434,
-      "pa": 2303,
-      "ppg": 115.9,
-      "oppg": 109.7
+      "gp": 22,
+      "pf": 2552,
+      "pa": 2412,
+      "ppg": 116.0,
+      "oppg": 109.6
     },
     "PHX": {
       "gp": 21,
@@ -203,11 +203,11 @@
       "oppg": 119.2
     },
     "CLE": {
-      "gp": 21,
-      "pf": 2456,
-      "pa": 2471,
-      "ppg": 117.0,
-      "oppg": 117.7
+      "gp": 22,
+      "pf": 2572,
+      "pa": 2575,
+      "ppg": 116.9,
+      "oppg": 117.0
     },
     "DEN": {
       "gp": 20,
@@ -219,74 +219,20 @@
   },
   "games": [
     {
-      "ha": "WAS",
-      "hh": "MIA",
-      "away": "Washington Wizards",
-      "home": "Miami Heat",
-      "mktTotal": 230.5,
-      "mktSpreadHome": -10.5,
-      "mlHome": -478,
-      "mlAway": 360,
-      "myTotal": 235.9,
-      "mySpreadHome": -10.9,
-      "totalLean": "OVER",
-      "totalEdge": 5.4,
-      "spreadLean": "MIA",
-      "spreadEdge": 0.4,
-      "gpH": 20,
-      "gpA": 21
-    },
-    {
-      "ha": "CLE",
-      "hh": "CHI",
-      "away": "Cleveland Cavaliers",
-      "home": "Chicago Bulls",
-      "mktTotal": 237.5,
-      "mktSpreadHome": 3.5,
-      "mlHome": 130,
-      "mlAway": -155,
-      "myTotal": 247.6,
-      "mySpreadHome": 2.2,
-      "totalLean": "OVER",
-      "totalEdge": 10.1,
-      "spreadLean": "CHI",
-      "spreadEdge": 1.3,
-      "gpH": 20,
-      "gpA": 21
-    },
-    {
-      "ha": "UTA",
-      "hh": "POR",
-      "away": "Utah Jazz",
-      "home": "Portland Trail Blazers",
-      "mktTotal": 224.5,
-      "mktSpreadHome": -10.5,
-      "mlHome": -400,
-      "mlAway": 319,
-      "myTotal": 223.6,
-      "mySpreadHome": -15.2,
-      "totalLean": "UNDER",
-      "totalEdge": -0.9,
-      "spreadLean": "POR",
-      "spreadEdge": 4.7,
-      "gpH": 21,
-      "gpA": 22
-    },
-    {
       "ha": "PHI",
       "hh": "ATL",
       "away": "Philadelphia 76ers",
       "home": "Atlanta Hawks",
       "mktTotal": 227.0,
-      "mktSpreadHome": 2.0,
-      "mlHome": 105,
-      "mlAway": -125,
+      "mktSpreadHome": 1.5,
+      "mlHome": 100,
+      "mlAway": -120,
       "myTotal": 227.2,
       "mySpreadHome": -3.5,
       "totalLean": "OVER",
       "totalEdge": 0.2,
       "spreadLean": "ATL",
-      "spreadEdge": 5.5,
+      "spreadEdge": 5.0,
       "gpH": 21,
       "gpA": 23
     },
@@ -295,16 +241,16 @@
       "hh": "DAL",
       "away": "San Antonio Spurs",
       "home": "Dallas Mavericks",
-      "mktTotal": 222.5,
-      "mktSpreadHome": 9.5,
-      "mlHome": 270,
-      "mlAway": -335,
+      "mktTotal": 224.5,
+      "mktSpreadHome": 8.5,
+      "mlHome": 274,
+      "mlAway": -340,
       "myTotal": 222.2,
       "mySpreadHome": 8.4,
       "totalLean": "UNDER",
-      "totalEdge": -0.3,
+      "totalEdge": -2.3,
       "spreadLean": "DAL",
-      "spreadEdge": 1.1,
+      "spreadEdge": 0.1,
       "gpH": 21,
       "gpA": 23
     },
@@ -313,14 +259,14 @@
       "hh": "DET",
       "away": "Boston Celtics",
       "home": "Detroit Pistons",
-      "mktTotal": 208.5,
+      "mktTotal": 207.5,
       "mktSpreadHome": 2.5,
       "mlHome": 125,
       "mlAway": -150,
       "myTotal": 205.9,
       "mySpreadHome": -0.4,
       "totalLean": "UNDER",
-      "totalEdge": -2.6,
+      "totalEdge": -1.6,
       "spreadLean": "DET",
       "spreadEdge": 2.9,
       "gpH": 21,
@@ -333,15 +279,15 @@
       "home": "Portland Trail Blazers",
       "mktTotal": 224.5,
       "mktSpreadHome": -4.5,
-      "mlHome": -200,
-      "mlAway": 165,
+      "mlHome": -205,
+      "mlAway": 168,
       "myTotal": 225.6,
-      "mySpreadHome": -1.7,
+      "mySpreadHome": -1.9,
       "totalLean": "OVER",
       "totalEdge": 1.1,
       "spreadLean": "MEM",
-      "spreadEdge": -2.8,
-      "gpH": 21,
+      "spreadEdge": -2.6,
+      "gpH": 22,
       "gpA": 23
     }
   ]
