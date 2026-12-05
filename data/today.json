@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T22:59:21+00:00",
+  "updated": "2026-12-05T04:12:10+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 15,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 103,
+  "injuryCount": 104,
   "games": [
     {
       "ha": "PHI",
@@ -19,65 +19,59 @@
       "tip": 1796428800000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 107,
+      "ascore": 98,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Ariel Hukporti",
           "st": "OUT",
           "team": "PHI",
-          "note": "Injury/Illness - Right Achilles Tendon Rupture / Tear (2026-12-04, PHI@ATL). Prior reporti"
+          "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania "
         },
         {
           "p": "Jaylen Brown",
           "st": "OUT",
           "team": "PHI",
-          "note": "Injury/Illness - Left Hamstring Injury Management (2026-12-04, PHI@ATL). Prior reporting ("
+          "note": "Brown (hamstring) is out for Friday's game against Atlanta. Brown is in line for a fifth c"
         },
         {
           "p": "Dean Wade",
           "st": "OUT",
           "team": "PHI",
-          "note": "Injury/Illness - Left Hamstring Injury Management (2026-12-04, PHI@ATL). Prior reporting ("
+          "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta. Wade hasn't taken t"
         },
         {
           "p": "Henri Veesaar",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-04, PHI@ATL). Prior reporting (2026-0"
+          "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, th"
         },
         {
           "p": "Mouhamed Gueye",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Foot Fracture (2026-12-04, PHI@ATL). Prior reporting (2026-11-13): G"
+          "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks,"
         },
         {
           "p": "Asa Newell",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Great Toe Surgery (2026-12-04, PHI@ATL). Prior reporting (2026-11-17"
+          "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he wi"
         },
         {
           "p": "CJ McCollum",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-04, PHI@ATL). Prior reporting (2026-11-17): McC"
+          "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast N"
         },
         {
-          "p": "Rafael Castro",
-          "st": "GTD",
+          "p": "Luguentz Dort",
+          "st": "OUT",
           "team": "ATL",
-          "note": "G League - Two-Way (2026-12-04, PHI@ATL)."
-        },
-        {
-          "p": "Jalen Wilson",
-          "st": "GTD",
-          "team": "ATL",
-          "note": "G League - Two-Way (2026-12-04, PHI@ATL)."
+          "note": "Dort (shoulder) won't return to Friday's game against the 76ers. Dort will end his evening"
         }
       ],
       "lineups": {
@@ -100,11 +94,11 @@
       "tip": 1796437800000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 55,
+      "ascore": 64,
+      "period": 3,
+      "clock": "Q3 10:13",
       "injuries": [
         {
           "p": "Jayden Quaintance",
@@ -138,19 +132,19 @@
         },
         {
           "p": "Tobi Lawal",
-          "st": "GTD",
+          "st": "AVA",
           "team": "DAL",
-          "note": "Injury/Illness - Right Groin Strain (2026-12-04, SAS@DAL). Prior reporting (2026-12-03): L"
+          "note": "Injury/Illness - Right Groin Strain (2026-12-04, SAS@DAL)."
         },
         {
           "p": "Caleb Martin",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DAL",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-04, SAS@DAL). Prior reporting (2026-12-03): Ma"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-04, SAS@DAL). Prior reporting (2026-12-05): Ma"
         },
         {
           "p": "Marcus Sasser",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DAL",
           "note": "Injury/Illness - Left Tibialis Posterior Tendinopathy (2026-12-04, SAS@DAL). Prior reporti"
         }
@@ -248,61 +242,73 @@
           "p": "Scotty Pippen Jr.",
           "st": "OUT",
           "team": "MEM",
-          "note": "Pippen (back) is out for Wednesday's game against the Clippers. Pippen hasn't been availab"
+          "note": "Injury/Illness - Lumbar Disc Herniation (2026-12-05, MEM@POR). Prior reporting (2026-11-24"
         },
         {
           "p": "Richie Saunders",
           "st": "OUT",
           "team": "MEM",
-          "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN "
+          "note": "Injury/Illness - Right Knee Surgery (2026-12-05, MEM@POR). Prior reporting (2026-11-07): S"
         },
         {
           "p": "GG Jackson",
           "st": "OUT",
           "team": "MEM",
-          "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left fo"
+          "note": "Injury/Illness - Left 5th Metatarsal Fracture (2026-12-05, MEM@POR). Prior reporting (2026"
         },
         {
           "p": "Jerami Grant",
           "st": "OUT",
           "team": "MEM",
-          "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
+          "note": "Injury/Illness - Left Calf Strain (2026-12-05, MEM@POR). Prior reporting (2026-11-23): Gra"
         },
         {
           "p": "Cameron Boozer",
           "st": "OUT",
           "team": "MEM",
-          "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com report"
+          "note": "Injury/Illness - Right Medial Ankle Sprain (2026-12-05, MEM@POR). Prior reporting (2026-11"
+        },
+        {
+          "p": "Karim Lopez",
+          "st": "OUT",
+          "team": "MEM",
+          "note": "G League - On Assignment (2026-12-05, MEM@POR)."
         },
         {
           "p": "Shaedon Sharpe",
           "st": "OUT",
           "team": "POR",
-          "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams "
+          "note": "Injury/Illness - Right Meniscus Surgery (2026-12-05, MEM@POR). Prior reporting (2026-08-24"
         },
         {
           "p": "Vit Krejci",
           "st": "OUT",
           "team": "POR",
-          "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in"
+          "note": "Injury/Illness - Left Ankle Fracture (2026-12-05, MEM@POR). Prior reporting (2026-11-11): "
         },
         {
           "p": "Damian Lillard",
           "st": "OUT",
           "team": "POR",
-          "note": "Lillard (calf) is listed as out for Thursday's game against Utah. Lillard will now miss hi"
+          "note": "Injury/Illness - Right Calf Injury Management (2026-12-05, MEM@POR). Prior reporting (2026"
         },
         {
           "p": "Hansen Yang",
           "st": "OUT",
           "team": "POR",
-          "note": "Hansen (ankle) is listed as out for Thursday's game versus Utah. Hansen will miss his four"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-05, MEM@POR). Prior reporting (2026-12-05): Ha"
         },
         {
           "p": "Robert Williams III",
-          "st": "OUT",
+          "st": "GTD",
           "team": "POR",
-          "note": "Williams (illness) has been ruled out for Thursday's game against the Jazz. Williams will "
+          "note": "Injury/Illness - Gastrointestinal Illness (2026-12-05, MEM@POR). Prior reporting (2026-12-"
+        },
+        {
+          "p": "Jrue Holiday",
+          "st": "GTD",
+          "team": "POR",
+          "note": "Injury/Illness - Left Shoulder Inflammation / Soreness (2026-12-05, MEM@POR). Prior report"
         }
       ],
       "lineups": {
