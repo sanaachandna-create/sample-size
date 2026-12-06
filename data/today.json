@@ -1,168 +1,12 @@
 {
-  "updated": "2026-12-06T03:28:35+00:00",
+  "updated": "2026-12-06T05:30:22+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
-  "count": 13,
+  "count": 12,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 104,
+  "injuryCount": 92,
   "games": [
-    {
-      "ha": "BOS",
-      "away": "Boston Celtics",
-      "arec": "",
-      "arank": "",
-      "hh": "DET",
-      "home": "Detroit Pistons",
-      "hrec": "",
-      "hrank": "",
-      "tip": 1796517000000,
-      "channel": "League Pass",
-      "national": false,
-      "status": "post",
-      "hscore": 103,
-      "ascore": 117,
-      "period": 4,
-      "clock": "Final",
-      "injuries": [
-        {
-          "p": "Jalen Duren",
-          "st": "OUT",
-          "team": "DET",
-          "note": "Duren is expected to remain sidelined for at least one more week after suffering a left an"
-        },
-        {
-          "p": "Taurean Prince",
-          "st": "OUT",
-          "team": "DET",
-          "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four "
-        },
-        {
-          "p": "Cade Cunningham",
-          "st": "OUT",
-          "team": "DET",
-          "note": "Cunningham (knee) won't play Saturday against the Celtics. This will be Cunningham's sixth"
-        },
-        {
-          "p": "Paul Reed",
-          "st": "GTD",
-          "team": "DET",
-          "note": "Reed headed back to the locker room after twisting his right ankle during Saturday's game "
-        },
-        {
-          "p": "Javonte Green",
-          "st": "OUT",
-          "team": "DET",
-          "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero"
-        }
-      ],
-      "lineups": {
-        "away": [],
-        "home": []
-      },
-      "players": [],
-      "ref": {},
-      "h2h": ""
-    },
-    {
-      "ha": "MEM",
-      "away": "Memphis Grizzlies",
-      "arec": "",
-      "arank": "",
-      "hh": "POR",
-      "home": "Portland Trail Blazers",
-      "hrec": "",
-      "hrank": "",
-      "tip": 1796526000000,
-      "channel": "League Pass",
-      "national": false,
-      "status": "in",
-      "hscore": 19,
-      "ascore": 13,
-      "period": 1,
-      "clock": "Q1 3:03",
-      "injuries": [
-        {
-          "p": "Scotty Pippen Jr.",
-          "st": "OUT",
-          "team": "MEM",
-          "note": "Injury/Illness - Lumbar Disc Herniation (2026-12-05, MEM@POR). Prior reporting (2026-11-24"
-        },
-        {
-          "p": "Richie Saunders",
-          "st": "OUT",
-          "team": "MEM",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-05, MEM@POR). Prior reporting (2026-11-07): S"
-        },
-        {
-          "p": "GG Jackson",
-          "st": "OUT",
-          "team": "MEM",
-          "note": "Injury/Illness - Left 5th Metatarsal Fracture (2026-12-05, MEM@POR). Prior reporting (2026"
-        },
-        {
-          "p": "Jerami Grant",
-          "st": "OUT",
-          "team": "MEM",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-05, MEM@POR). Prior reporting (2026-11-23): Gra"
-        },
-        {
-          "p": "Cameron Boozer",
-          "st": "OUT",
-          "team": "MEM",
-          "note": "Injury/Illness - Right Medial Ankle Sprain (2026-12-05, MEM@POR). Prior reporting (2026-11"
-        },
-        {
-          "p": "Karim Lopez",
-          "st": "OUT",
-          "team": "MEM",
-          "note": "G League - On Assignment (2026-12-05, MEM@POR)."
-        },
-        {
-          "p": "Shaedon Sharpe",
-          "st": "OUT",
-          "team": "POR",
-          "note": "Injury/Illness - Right Meniscus Surgery (2026-12-05, MEM@POR). Prior reporting (2026-08-24"
-        },
-        {
-          "p": "Vit Krejci",
-          "st": "OUT",
-          "team": "POR",
-          "note": "Injury/Illness - Left Ankle Fracture (2026-12-05, MEM@POR). Prior reporting (2026-11-11): "
-        },
-        {
-          "p": "Damian Lillard",
-          "st": "OUT",
-          "team": "POR",
-          "note": "Injury/Illness - Right Calf Injury Management (2026-12-05, MEM@POR). Prior reporting (2026"
-        },
-        {
-          "p": "Hansen Yang",
-          "st": "OUT",
-          "team": "POR",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-05, MEM@POR). Prior reporting (2026-12-05): Ha"
-        },
-        {
-          "p": "Robert Williams III",
-          "st": "AVA",
-          "team": "POR",
-          "note": "Injury/Illness - Gastrointestinal Illness (2026-12-05, MEM@POR)."
-        },
-        {
-          "p": "Jrue Holiday",
-          "st": "OUT",
-          "team": "POR",
-          "note": "Injury/Illness - Left Shoulder Inflammation / Soreness (2026-12-05, MEM@POR). Prior report"
-        }
-      ],
-      "lineups": {
-        "away": [],
-        "home": []
-      },
-      "players": [],
-      "ref": {},
-      "h2h": ""
-    },
     {
       "ha": "PHX",
       "away": "Phoenix Suns",
@@ -972,6 +816,63 @@
           "st": "GTD",
           "team": "NOP",
           "note": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pe"
+        }
+      ],
+      "lineups": {
+        "away": [],
+        "home": []
+      },
+      "players": [],
+      "ref": {},
+      "h2h": ""
+    },
+    {
+      "ha": "BOS",
+      "away": "Boston Celtics",
+      "arec": "",
+      "arank": "",
+      "hh": "ATL",
+      "home": "Atlanta Hawks",
+      "hrec": "",
+      "hrank": "",
+      "tip": 1796706000000,
+      "channel": "League Pass",
+      "national": false,
+      "status": "pre",
+      "hscore": 0,
+      "ascore": 0,
+      "period": 0,
+      "clock": "",
+      "injuries": [
+        {
+          "p": "Henri Veesaar",
+          "st": "OUT",
+          "team": "ATL",
+          "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, th"
+        },
+        {
+          "p": "Mouhamed Gueye",
+          "st": "OUT",
+          "team": "ATL",
+          "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks,"
+        },
+        {
+          "p": "Asa Newell",
+          "st": "OUT",
+          "team": "ATL",
+          "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he wi"
+        },
+        {
+          "p": "CJ McCollum",
+          "st": "OUT",
+          "team": "ATL",
+          "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast N"
+        },
+        {
+          "p": "Luguentz Dort",
+          "st": "GTD",
+          "team": "ATL",
+          "note": "Dort (shoulder) won't return to Friday's game against the 76ers. Dort will end his evening"
         }
       ],
       "lineups": {
