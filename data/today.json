@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T05:30:22+00:00",
+  "updated": "2026-12-06T14:38:52+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
-  "count": 12,
+  "count": 13,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 92,
+  "injuryCount": 99,
   "games": [
     {
       "ha": "PHX",
@@ -835,7 +835,7 @@
       "home": "Atlanta Hawks",
       "hrec": "",
       "hrank": "",
-      "tip": 1796706000000,
+      "tip": 1796774400000,
       "channel": "League Pass",
       "national": false,
       "status": "pre",
@@ -873,6 +873,75 @@
           "st": "GTD",
           "team": "ATL",
           "note": "Dort (shoulder) won't return to Friday's game against the 76ers. Dort will end his evening"
+        }
+      ],
+      "lineups": {
+        "away": [],
+        "home": []
+      },
+      "players": [],
+      "ref": {},
+      "h2h": ""
+    },
+    {
+      "ha": "SAS",
+      "away": "San Antonio Spurs",
+      "arec": "",
+      "arank": "",
+      "hh": "MEM",
+      "home": "Memphis Grizzlies",
+      "hrec": "",
+      "hrank": "",
+      "tip": 1796783400000,
+      "channel": "League Pass",
+      "national": false,
+      "status": "pre",
+      "hscore": 0,
+      "ascore": 0,
+      "period": 0,
+      "clock": "",
+      "injuries": [
+        {
+          "p": "Jayden Quaintance",
+          "st": "OUT",
+          "team": "SAS",
+          "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks. Quaintance u"
+        },
+        {
+          "p": "Tobias Harris",
+          "st": "OUT",
+          "team": "SAS",
+          "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday. Harris presumabl"
+        },
+        {
+          "p": "Scotty Pippen Jr.",
+          "st": "OUT",
+          "team": "MEM",
+          "note": "Pippen (back) is out for Wednesday's game against the Clippers. Pippen hasn't been availab"
+        },
+        {
+          "p": "Richie Saunders",
+          "st": "OUT",
+          "team": "MEM",
+          "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN "
+        },
+        {
+          "p": "GG Jackson",
+          "st": "OUT",
+          "team": "MEM",
+          "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left fo"
+        },
+        {
+          "p": "Jerami Grant",
+          "st": "OUT",
+          "team": "MEM",
+          "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
+        },
+        {
+          "p": "Cameron Boozer",
+          "st": "OUT",
+          "team": "MEM",
+          "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com report"
         }
       ],
       "lineups": {
