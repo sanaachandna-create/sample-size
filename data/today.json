@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T05:53:17+00:00",
+  "updated": "2026-12-07T17:50:51+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 19,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 147,
+  "injuryCount": 150,
   "games": [
     {
       "ha": "MIA",
@@ -29,7 +29,7 @@
           "p": "Pelle Larsson",
           "st": "GTD",
           "team": "MIA",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-07, MIA@IND). Prior reporting (2026-12-06): L"
+          "note": "Injury/Illness - Right Ankle Sprain (2026-12-07, MIA@IND). Prior reporting (2026-12-07): L"
         },
         {
           "p": "Giannis Antetokounmpo",
@@ -152,7 +152,13 @@
           "p": "Trayce Jackson-Davis",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-07, CHA@TOR). Prior reporting (2026-12-06): Ja"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-07, CHA@TOR). Prior reporting (2026-12-07): Ja"
+        },
+        {
+          "p": "Kevin McCullar Jr.",
+          "st": "OUT",
+          "team": "TOR",
+          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
         }
       ],
       "lineups": {
@@ -231,9 +237,9 @@
         },
         {
           "p": "Norman Powell",
-          "st": "GTD",
+          "st": "OUT",
           "team": "CHI",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-12-06"
+          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-12-07"
         },
         {
           "p": "Tobe Awaka",
@@ -302,7 +308,7 @@
           "p": "Gary Payton II",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Left Knee Effusion / Swelling (2026-12-07, GSW@NOP)."
+          "note": "Injury/Illness - Left Knee Effusion / Swelling (2026-12-07, GSW@NOP). Prior reporting (202"
         },
         {
           "p": "Julian Reese",
@@ -312,9 +318,9 @@
         },
         {
           "p": "Bennedict Mathurin",
-          "st": "GTD",
+          "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Plantar Fasciitis (2026-12-07, GSW@NOP). Prior reporting (2026-12-06"
+          "note": "Injury/Illness - Left Plantar Fasciitis (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
         },
         {
           "p": "Malik Dia",
@@ -330,9 +336,9 @@
         },
         {
           "p": "Karlo Matkovic",
-          "st": "GTD",
+          "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Achilles Soreness (2026-12-07, GSW@NOP). Prior reporting (2026-12-06"
+          "note": "Injury/Illness - Left Achilles Soreness (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
         },
         {
           "p": "Jaron Pierre Jr.",
@@ -393,9 +399,9 @@
         },
         {
           "p": "Luguentz Dort",
-          "st": "GTD",
+          "st": "OUT",
           "team": "ATL",
-          "note": "Dort (shoulder) won't return to Friday's game against the 76ers. Dort will end his evening"
+          "note": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evalua"
         }
       ],
       "lineups": {
@@ -512,6 +518,12 @@
           "note": "2026-12-06"
         },
         {
+          "p": "Dalton Knecht",
+          "st": "GTD",
+          "team": "NYK",
+          "note": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seve"
+        },
+        {
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
@@ -588,9 +600,9 @@
         },
         {
           "p": "Norman Powell",
-          "st": "GTD",
+          "st": "OUT",
           "team": "CHI",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-12-06"
+          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-12-07"
         },
         {
           "p": "Tobe Awaka",
@@ -813,9 +825,9 @@
         },
         {
           "p": "Bennedict Mathurin",
-          "st": "GTD",
+          "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Plantar Fasciitis (2026-12-07, GSW@NOP). Prior reporting (2026-12-06"
+          "note": "Injury/Illness - Left Plantar Fasciitis (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
         },
         {
           "p": "Malik Dia",
@@ -831,9 +843,9 @@
         },
         {
           "p": "Karlo Matkovic",
-          "st": "GTD",
+          "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Achilles Soreness (2026-12-07, GSW@NOP). Prior reporting (2026-12-06"
+          "note": "Injury/Illness - Left Achilles Soreness (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
         },
         {
           "p": "Jaron Pierre Jr.",
@@ -938,7 +950,7 @@
           "p": "Pelle Larsson",
           "st": "GTD",
           "team": "MIA",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-07, MIA@IND). Prior reporting (2026-12-06): L"
+          "note": "Injury/Illness - Right Ankle Sprain (2026-12-07, MIA@IND). Prior reporting (2026-12-07): L"
         },
         {
           "p": "Giannis Antetokounmpo",
@@ -1001,7 +1013,13 @@
           "p": "Trayce Jackson-Davis",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-07, CHA@TOR). Prior reporting (2026-12-06): Ja"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-07, CHA@TOR). Prior reporting (2026-12-07): Ja"
+        },
+        {
+          "p": "Kevin McCullar Jr.",
+          "st": "OUT",
+          "team": "TOR",
+          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
         },
         {
           "p": "Myles Turner",
@@ -1070,7 +1088,7 @@
           "p": "Dereck Lively II",
           "st": "OUT",
           "team": "DAL",
-          "note": "Lively (foot) has been ruled out for Monday's game against Boston. Lively has yet to make "
+          "note": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluate"
         },
         {
           "p": "Tarik Biberovic",
@@ -1226,7 +1244,7 @@
           "p": "Gary Payton II",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Left Knee Effusion / Swelling (2026-12-07, GSW@NOP)."
+          "note": "Injury/Illness - Left Knee Effusion / Swelling (2026-12-07, GSW@NOP). Prior reporting (202"
         }
       ],
       "lineups": {
@@ -1310,7 +1328,7 @@
           "p": "Donte DiVincenzo",
           "st": "OUT",
           "team": "MIN",
-          "note": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a r"
+          "note": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday. After sufferin"
         },
         {
           "p": "Anthony Edwards",
@@ -1322,7 +1340,7 @@
           "p": "Jaylen Clark",
           "st": "OUT",
           "team": "MIN",
-          "note": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 da"
+          "note": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday. Clark is presumabl"
         },
         {
           "p": "LaMelo Ball",
