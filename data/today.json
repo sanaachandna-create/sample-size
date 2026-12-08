@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T21:20:36+00:00",
+  "updated": "2026-12-08T04:47:51+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 19,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 150,
+  "injuryCount": 115,
   "games": [
     {
       "ha": "MIA",
@@ -19,53 +19,41 @@
       "tip": 1796688000000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 138,
+      "ascore": 110,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
-        {
-          "p": "Pelle Larsson",
-          "st": "GTD",
-          "team": "MIA",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-07, MIA@IND). Prior reporting (2026-12-07): L"
-        },
         {
           "p": "Giannis Antetokounmpo",
           "st": "GTD",
           "team": "MIA",
-          "note": "Injury/Illness - Left Toe Soreness (2026-12-07, MIA@IND). Prior reporting (2026-12-06): An"
+          "note": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers. Antetokounmpo"
         },
         {
-          "p": "Tre Donaldson",
-          "st": "OUT",
+          "p": "Klay Thompson",
+          "st": "GTD",
           "team": "MIA",
-          "note": "G League - Two-Way (2026-12-07, MIA@IND)."
-        },
-        {
-          "p": "Keshad Johnson",
-          "st": "OUT",
-          "team": "MIA",
-          "note": "G League - Two-Way (2026-12-07, MIA@IND)."
+          "note": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle."
         },
         {
           "p": "Ben Sheppard",
           "st": "OUT",
           "team": "IND",
-          "note": "Injury/Illness - Left Meniscus Surgery (2026-12-07, MIA@IND). Prior reporting (2026-10-28)"
+          "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to "
         },
         {
           "p": "Quenton Jackson",
           "st": "OUT",
           "team": "IND",
-          "note": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture) (2026-12-07, MIA@IND). Prio"
+          "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis "
         },
         {
           "p": "Johnny Furphy",
           "st": "OUT",
           "team": "IND",
-          "note": "Return to Competition Reconditioning (2026-12-07, MIA@IND). Prior reporting (2026-12-06): "
+          "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat. Furphy suff"
         }
       ],
       "lineups": {
@@ -88,77 +76,35 @@
       "tip": 1796689800000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 117,
+      "ascore": 111,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Hamstring Strain (2026-12-07, CHA@TOR). Prior reporting (2026-11-08)"
-        },
-        {
-          "p": "Michael Ajayi",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Kylan Boswell",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "PJ Hall",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Liam McNeeley",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Hannes Steinbach",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Coby White",
-          "st": "GTD",
-          "team": "CHA",
-          "note": "Injury/Illness - Low Back Soreness (2026-12-07, CHA@TOR). Prior reporting (2026-12-06): Wh"
+          "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-eval"
         },
         {
           "p": "Kawhi Leonard",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-07, CHA@TOR). Prior reporting (2026-"
+          "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN. Leon"
         },
         {
           "p": "RJ Barrett",
-          "st": "GTD",
+          "st": "OUT",
           "team": "TOR",
-          "note": "Return to Competition Reconditioning (2026-12-07, CHA@TOR). Prior reporting (2026-12-06): "
+          "note": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy"
         },
         {
           "p": "Trayce Jackson-Davis",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-07, CHA@TOR). Prior reporting (2026-12-07): Ja"
-        },
-        {
-          "p": "Kevin McCullar Jr.",
-          "st": "OUT",
-          "team": "TOR",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
+          "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports. "
         }
       ],
       "lineups": {
@@ -181,77 +127,41 @@
       "tip": 1796691600000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 91,
+      "ascore": 118,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Nolan Traor\u00e9",
           "st": "OUT",
           "team": "BKN",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-11-23"
+          "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, M"
         },
         {
           "p": "Moritz Wagner",
           "st": "OUT",
           "team": "BKN",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-07, BKN@CHI). Prior reporting (2026-"
-        },
-        {
-          "p": "Egor Demin",
-          "st": "AVA",
-          "team": "BKN",
-          "note": "Injury/Illness - Back Stiffness (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Joshua Jefferson",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - On Assignment (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Chaney Johnson",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - Two-Way (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Drake Powell",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - On Assignment (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Ben Saraf",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - On Assignment (2026-12-07, BKN@CHI)."
+          "note": "Wagner (knee) has been ruled out for Monday's game against the Bulls. Wagner will miss his"
         },
         {
           "p": "Caleb Wilson",
           "st": "OUT",
           "team": "CHI",
-          "note": "Injury/Illness - Right Metacarpal Fracture (2026-12-07, BKN@CHI). Prior reporting (2026-11"
+          "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports. The r"
         },
         {
           "p": "Norman Powell",
           "st": "OUT",
           "team": "CHI",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-12-07"
+          "note": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn. As expected, Pow"
         },
         {
-          "p": "Tobe Awaka",
+          "p": "Josh Giddey",
           "st": "OUT",
           "team": "CHI",
-          "note": "G League - Two-Way (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Jaylin Sellers",
-          "st": "OUT",
-          "team": "CHI",
-          "note": "G League - Two-Way (2026-12-07, BKN@CHI)."
+          "note": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports. Gi"
         }
       ],
       "lineups": {
@@ -274,77 +184,53 @@
       "tip": 1796691600000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 119,
+      "ascore": 120,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Kristaps Porzingis",
           "st": "OUT",
           "team": "GSW",
-          "note": "Not With Team (2026-12-07, GSW@NOP). Prior reporting (2026-11-06): Porzingis announced on "
+          "note": "Porzingis announced on his social media that he's stepping away from basketball. Porzingis"
         },
         {
           "p": "Jimmy Butler",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-07, GSW@NOP). Prior reporting (2026-1"
+          "note": "Butler (knee) could return sometime between January and February as he continues recoverin"
         },
         {
           "p": "Moses Moody",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Left Patellar Tendon Repair / Surgery (2026-12-07, GSW@NOP). Prior report"
-        },
-        {
-          "p": "Stephen Curry",
-          "st": "GTD",
-          "team": "GSW",
-          "note": "Injury/Illness - Right Oblique Tear (2026-12-07, GSW@NOP). Prior reporting (2026-12-05): H"
+          "note": "Moody (knee) is progressing toward a potential return between December and January after r"
         },
         {
           "p": "Gary Payton II",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Left Knee Effusion / Swelling (2026-12-07, GSW@NOP). Prior reporting (202"
+          "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans. Payton is dealing"
         },
         {
           "p": "Julian Reese",
-          "st": "OUT",
+          "st": "GTD",
           "team": "NOP",
-          "note": "G League - Two-Way (2026-12-07, GSW@NOP). Prior reporting (2026-11-25): The Pelicans trans"
+          "note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be avail"
         },
         {
           "p": "Bennedict Mathurin",
           "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Plantar Fasciitis (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
-        },
-        {
-          "p": "Malik Dia",
-          "st": "OUT",
-          "team": "NOP",
-          "note": "G League - Two-Way (2026-12-07, GSW@NOP)."
-        },
-        {
-          "p": "AJ Johnson",
-          "st": "OUT",
-          "team": "NOP",
-          "note": "G League - On Assignment (2026-12-07, GSW@NOP)."
+          "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors. Mathurin will m"
         },
         {
           "p": "Karlo Matkovic",
           "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Achilles Soreness (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
-        },
-        {
-          "p": "Jaron Pierre Jr.",
-          "st": "OUT",
-          "team": "NOP",
-          "note": "G League - Two-Way (2026-12-07, GSW@NOP)."
+          "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State. Matkovic wa"
         }
       ],
       "lineups": {
@@ -377,31 +263,31 @@
           "p": "Henri Veesaar",
           "st": "OUT",
           "team": "ATL",
-          "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, th"
+          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-08, BOS@ATL). Prior reporting (2026-0"
         },
         {
           "p": "Mouhamed Gueye",
           "st": "OUT",
           "team": "ATL",
-          "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks,"
+          "note": "Injury/Illness - Left Foot Fracture (2026-12-08, BOS@ATL). Prior reporting (2026-11-13): G"
         },
         {
           "p": "Asa Newell",
           "st": "OUT",
           "team": "ATL",
-          "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he wi"
+          "note": "Injury/Illness - Left Great Toe Surgery (2026-12-08, BOS@ATL). Prior reporting (2026-11-17"
         },
         {
           "p": "CJ McCollum",
           "st": "OUT",
           "team": "ATL",
-          "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast N"
+          "note": "Injury/Illness - Left Calf Strain (2026-12-08, BOS@ATL). Prior reporting (2026-11-17): McC"
         },
         {
           "p": "Luguentz Dort",
           "st": "OUT",
           "team": "ATL",
-          "note": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evalua"
+          "note": "Injury/Illness - Left Shoulder AC Joint Sprain (2026-12-08, BOS@ATL). Prior reporting (202"
         }
       ],
       "lineups": {
@@ -434,43 +320,61 @@
           "p": "Jayden Quaintance",
           "st": "OUT",
           "team": "SAS",
-          "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks. Quaintance u"
+          "note": "Injury/Illness - Right Knee Surgery (2026-12-08, SAS@MEM). Prior reporting (2026-12-03): Q"
         },
         {
           "p": "Tobias Harris",
           "st": "OUT",
           "team": "SAS",
-          "note": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio "
+          "note": "Injury/Illness - Left Calf Strain (2026-12-08, SAS@MEM). Prior reporting (2026-12-07): Har"
         },
         {
           "p": "Scotty Pippen Jr.",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MEM",
-          "note": "Pippen (back) is out for Wednesday's game against the Clippers. Pippen hasn't been availab"
+          "note": "Injury/Illness - Lumbar Disc Herniation (2026-12-08, SAS@MEM). Prior reporting (2026-12-07"
         },
         {
           "p": "Richie Saunders",
           "st": "OUT",
           "team": "MEM",
-          "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN "
+          "note": "Injury/Illness - Right Knee Surgery (2026-12-08, SAS@MEM). Prior reporting (2026-11-07): S"
         },
         {
           "p": "GG Jackson",
           "st": "OUT",
           "team": "MEM",
-          "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left fo"
+          "note": "Injury/Illness - Left 5th Metatarsal Fracture (2026-12-08, SAS@MEM). Prior reporting (2026"
         },
         {
           "p": "Jerami Grant",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MEM",
-          "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
+          "note": "Injury/Illness - Left Calf Strain (2026-12-08, SAS@MEM). Prior reporting (2026-12-07): Gra"
         },
         {
           "p": "Cameron Boozer",
           "st": "OUT",
           "team": "MEM",
-          "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com report"
+          "note": "Injury/Illness - Right Medial Ankle Sprain (2026-12-08, SAS@MEM). Prior reporting (2026-11"
+        },
+        {
+          "p": "Ty Jerome",
+          "st": "GTD",
+          "team": "MEM",
+          "note": "Injury/Illness - Right Hamstring Soreness (2026-12-08, SAS@MEM). Prior reporting (2026-12-"
+        },
+        {
+          "p": "Cedric Coward",
+          "st": "GTD",
+          "team": "MEM",
+          "note": "Injury/Illness - Right Calf Soreness (2026-12-08, SAS@MEM). Prior reporting (2026-12-07): "
+        },
+        {
+          "p": "Karim Lopez",
+          "st": "OUT",
+          "team": "MEM",
+          "note": "G League - On Assignment (2026-12-08, SAS@MEM)."
         }
       ],
       "lineups": {
@@ -521,43 +425,7 @@
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Hamstring Strain (2026-12-07, CHA@TOR). Prior reporting (2026-11-08)"
-        },
-        {
-          "p": "Michael Ajayi",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Kylan Boswell",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "PJ Hall",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Liam McNeeley",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Hannes Steinbach",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-07, CHA@TOR)."
-        },
-        {
-          "p": "Coby White",
-          "st": "GTD",
-          "team": "CHA",
-          "note": "Injury/Illness - Low Back Soreness (2026-12-07, CHA@TOR). Prior reporting (2026-12-06): Wh"
+          "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-eval"
         }
       ],
       "lineups": {
@@ -590,25 +458,19 @@
           "p": "Caleb Wilson",
           "st": "OUT",
           "team": "CHI",
-          "note": "Injury/Illness - Right Metacarpal Fracture (2026-12-07, BKN@CHI). Prior reporting (2026-11"
+          "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports. The r"
         },
         {
           "p": "Norman Powell",
           "st": "OUT",
           "team": "CHI",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-12-07"
+          "note": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn. As expected, Pow"
         },
         {
-          "p": "Tobe Awaka",
+          "p": "Josh Giddey",
           "st": "OUT",
           "team": "CHI",
-          "note": "G League - Two-Way (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Jaylin Sellers",
-          "st": "OUT",
-          "team": "CHI",
-          "note": "G League - Two-Way (2026-12-07, BKN@CHI)."
+          "note": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports. Gi"
         },
         {
           "p": "Jonathan Isaac",
@@ -665,19 +527,19 @@
           "p": "Ben Sheppard",
           "st": "OUT",
           "team": "IND",
-          "note": "Injury/Illness - Left Meniscus Surgery (2026-12-07, MIA@IND). Prior reporting (2026-10-28)"
+          "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to "
         },
         {
           "p": "Quenton Jackson",
           "st": "OUT",
           "team": "IND",
-          "note": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture) (2026-12-07, MIA@IND). Prio"
+          "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis "
         },
         {
           "p": "Johnny Furphy",
           "st": "OUT",
           "team": "IND",
-          "note": "Return to Competition Reconditioning (2026-12-07, MIA@IND). Prior reporting (2026-12-06): "
+          "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat. Furphy suff"
         },
         {
           "p": "Tristan Vukcevic",
@@ -813,81 +675,33 @@
       "injuries": [
         {
           "p": "Julian Reese",
-          "st": "OUT",
+          "st": "GTD",
           "team": "NOP",
-          "note": "G League - Two-Way (2026-12-07, GSW@NOP). Prior reporting (2026-11-25): The Pelicans trans"
+          "note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be avail"
         },
         {
           "p": "Bennedict Mathurin",
           "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Plantar Fasciitis (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
-        },
-        {
-          "p": "Malik Dia",
-          "st": "OUT",
-          "team": "NOP",
-          "note": "G League - Two-Way (2026-12-07, GSW@NOP)."
-        },
-        {
-          "p": "AJ Johnson",
-          "st": "OUT",
-          "team": "NOP",
-          "note": "G League - On Assignment (2026-12-07, GSW@NOP)."
+          "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors. Mathurin will m"
         },
         {
           "p": "Karlo Matkovic",
           "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Left Achilles Soreness (2026-12-07, GSW@NOP). Prior reporting (2026-12-07"
-        },
-        {
-          "p": "Jaron Pierre Jr.",
-          "st": "OUT",
-          "team": "NOP",
-          "note": "G League - Two-Way (2026-12-07, GSW@NOP)."
+          "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State. Matkovic wa"
         },
         {
           "p": "Nolan Traor\u00e9",
           "st": "OUT",
           "team": "BKN",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-07, BKN@CHI). Prior reporting (2026-11-23"
+          "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, M"
         },
         {
           "p": "Moritz Wagner",
           "st": "OUT",
           "team": "BKN",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-07, BKN@CHI). Prior reporting (2026-"
-        },
-        {
-          "p": "Egor Demin",
-          "st": "AVA",
-          "team": "BKN",
-          "note": "Injury/Illness - Back Stiffness (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Joshua Jefferson",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - On Assignment (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Chaney Johnson",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - Two-Way (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Drake Powell",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - On Assignment (2026-12-07, BKN@CHI)."
-        },
-        {
-          "p": "Ben Saraf",
-          "st": "OUT",
-          "team": "BKN",
-          "note": "G League - On Assignment (2026-12-07, BKN@CHI)."
+          "note": "Wagner (knee) has been ruled out for Monday's game against the Bulls. Wagner will miss his"
         }
       ],
       "lineups": {
@@ -941,28 +755,16 @@
           "note": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham "
         },
         {
-          "p": "Pelle Larsson",
-          "st": "GTD",
-          "team": "MIA",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-07, MIA@IND). Prior reporting (2026-12-07): L"
-        },
-        {
           "p": "Giannis Antetokounmpo",
           "st": "GTD",
           "team": "MIA",
-          "note": "Injury/Illness - Left Toe Soreness (2026-12-07, MIA@IND). Prior reporting (2026-12-06): An"
+          "note": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers. Antetokounmpo"
         },
         {
-          "p": "Tre Donaldson",
-          "st": "OUT",
+          "p": "Klay Thompson",
+          "st": "GTD",
           "team": "MIA",
-          "note": "G League - Two-Way (2026-12-07, MIA@IND)."
-        },
-        {
-          "p": "Keshad Johnson",
-          "st": "OUT",
-          "team": "MIA",
-          "note": "G League - Two-Way (2026-12-07, MIA@IND)."
+          "note": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle."
         }
       ],
       "lineups": {
@@ -995,25 +797,19 @@
           "p": "Kawhi Leonard",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-07, CHA@TOR). Prior reporting (2026-"
+          "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN. Leon"
         },
         {
           "p": "RJ Barrett",
-          "st": "GTD",
+          "st": "OUT",
           "team": "TOR",
-          "note": "Return to Competition Reconditioning (2026-12-07, CHA@TOR). Prior reporting (2026-12-06): "
+          "note": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy"
         },
         {
           "p": "Trayce Jackson-Davis",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-07, CHA@TOR). Prior reporting (2026-12-07): Ja"
-        },
-        {
-          "p": "Kevin McCullar Jr.",
-          "st": "OUT",
-          "team": "TOR",
-          "note": "G League - Two-Way (2026-12-07, CHA@TOR)."
+          "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports. "
         },
         {
           "p": "Myles Turner",
@@ -1220,31 +1016,25 @@
           "p": "Kristaps Porzingis",
           "st": "OUT",
           "team": "GSW",
-          "note": "Not With Team (2026-12-07, GSW@NOP). Prior reporting (2026-11-06): Porzingis announced on "
+          "note": "Porzingis announced on his social media that he's stepping away from basketball. Porzingis"
         },
         {
           "p": "Jimmy Butler",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-07, GSW@NOP). Prior reporting (2026-1"
+          "note": "Butler (knee) could return sometime between January and February as he continues recoverin"
         },
         {
           "p": "Moses Moody",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Left Patellar Tendon Repair / Surgery (2026-12-07, GSW@NOP). Prior report"
-        },
-        {
-          "p": "Stephen Curry",
-          "st": "GTD",
-          "team": "GSW",
-          "note": "Injury/Illness - Right Oblique Tear (2026-12-07, GSW@NOP). Prior reporting (2026-12-05): H"
+          "note": "Moody (knee) is progressing toward a potential return between December and January after r"
         },
         {
           "p": "Gary Payton II",
           "st": "OUT",
           "team": "GSW",
-          "note": "Injury/Illness - Left Knee Effusion / Swelling (2026-12-07, GSW@NOP). Prior reporting (202"
+          "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans. Payton is dealing"
         }
       ],
       "lineups": {
