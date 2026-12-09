@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T19:58:48+00:00",
+  "updated": "2026-12-09T01:39:19+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 15,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 95,
+  "injuryCount": 98,
   "games": [
     {
       "ha": "BOS",
@@ -19,11 +19,11 @@
       "tip": 1796774400000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 62,
+      "ascore": 76,
+      "period": 3,
+      "clock": "Q3 7:27",
       "injuries": [
         {
           "p": "Henri Veesaar",
@@ -54,6 +54,12 @@
           "st": "OUT",
           "team": "ATL",
           "note": "Injury/Illness - Left Shoulder AC Joint Sprain (2026-12-08, BOS@ATL). Prior reporting (202"
+        },
+        {
+          "p": "Rafael Castro",
+          "st": "OUT",
+          "team": "ATL",
+          "note": "Coach's Decision (2026-12-08, BOS@ATL)."
         }
       ],
       "lineups": {
@@ -185,7 +191,7 @@
           "p": "OG Anunoby",
           "st": "GTD",
           "team": "NYK",
-          "note": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy"
+          "note": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of Sp"
         },
         {
           "p": "Dalton Knecht",
@@ -197,7 +203,7 @@
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-eval"
+          "note": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of Clut"
         }
       ],
       "lineups": {
@@ -743,7 +749,7 @@
           "p": "Dejounte Murray",
           "st": "OUT",
           "team": "PHX",
-          "note": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of T"
+          "note": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game agains"
         }
       ],
       "lineups": {
@@ -782,7 +788,7 @@
           "p": "Jamal Murray",
           "st": "GTD",
           "team": "DEN",
-          "note": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and o"
+          "note": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denve"
         },
         {
           "p": "Kristaps Porzingis",
@@ -858,6 +864,18 @@
           "st": "OUT",
           "team": "UTA",
           "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyro"
+        },
+        {
+          "p": "Austin Reaves",
+          "st": "GTD",
+          "team": "LAL",
+          "note": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County R"
+        },
+        {
+          "p": "Luka Doncic",
+          "st": "GTD",
+          "team": "LAL",
+          "note": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports. With Doncic hav"
         }
       ],
       "lineups": {
