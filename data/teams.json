@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T18:09:40+00:00",
+  "updated": "2026-12-09T03:40:47+00:00",
   "season": 2026,
-  "leaguePPG": 112.7,
+  "leaguePPG": 112.6,
   "error": null,
   "oddsError": null,
-  "gameCount": 2,
+  "gameCount": 1,
   "model": {
     "DET": {
       "gp": 22,
@@ -14,11 +14,11 @@
       "oppg": 106.1
     },
     "BOS": {
-      "gp": 23,
-      "pf": 2560,
-      "pa": 2368,
+      "gp": 24,
+      "pf": 2671,
+      "pa": 2465,
       "ppg": 111.3,
-      "oppg": 103.0
+      "oppg": 102.7
     },
     "NYK": {
       "gp": 23,
@@ -84,10 +84,10 @@
       "oppg": 109.7
     },
     "ATL": {
-      "gp": 22,
-      "pf": 2529,
-      "pa": 2455,
-      "ppg": 115.0,
+      "gp": 23,
+      "pf": 2626,
+      "pa": 2566,
+      "ppg": 114.2,
       "oppg": 111.6
     },
     "WAS": {
@@ -219,38 +219,20 @@
   },
   "games": [
     {
-      "ha": "BOS",
-      "hh": "ATL",
-      "away": "Boston Celtics",
-      "home": "Atlanta Hawks",
-      "mktTotal": 217.5,
-      "mktSpreadHome": 5.0,
-      "mlHome": 163,
-      "mlAway": -194,
-      "myTotal": 215.3,
-      "mySpreadHome": 2.6,
-      "totalLean": "UNDER",
-      "totalEdge": -2.2,
-      "spreadLean": "ATL",
-      "spreadEdge": 2.4,
-      "gpH": 22,
-      "gpA": 23
-    },
-    {
       "ha": "SAS",
       "hh": "MEM",
       "away": "San Antonio Spurs",
       "home": "Memphis Grizzlies",
-      "mktTotal": 217.5,
-      "mktSpreadHome": 9.5,
-      "mlHome": 312,
-      "mlAway": -395,
-      "myTotal": 223.8,
+      "mktTotal": 212.5,
+      "mktSpreadHome": 14.5,
+      "mlHome": 625,
+      "mlAway": -1107,
+      "myTotal": 224.0,
       "mySpreadHome": 0.6,
       "totalLean": "OVER",
-      "totalEdge": 6.3,
+      "totalEdge": 11.5,
       "spreadLean": "MEM",
-      "spreadEdge": 8.9,
+      "spreadEdge": 13.9,
       "gpH": 24,
       "gpA": 24
     }
