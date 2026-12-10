@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:26:03+00:00",
+  "updated": "2026-12-10T00:09:34+00:00",
   "season": 2026,
   "label": "2026-27",
   "error": null,
@@ -15,29 +15,29 @@
       "r": 2,
       "ab": "BOS",
       "nm": "Celtics",
-      "w": 15,
+      "w": 16,
       "l": 8
     },
     {
       "r": 3,
-      "ab": "ATL",
-      "nm": "Hawks",
-      "w": 14,
-      "l": 8
-    },
-    {
-      "r": 4,
       "ab": "DET",
       "nm": "Pistons",
       "w": 14,
       "l": 8
     },
     {
-      "r": 5,
+      "r": 4,
       "ab": "MIA",
       "nm": "Heat",
       "w": 14,
       "l": 8
+    },
+    {
+      "r": 5,
+      "ab": "ATL",
+      "nm": "Hawks",
+      "w": 14,
+      "l": 9
     },
     {
       "r": 6,
@@ -115,7 +115,7 @@
       "r": 1,
       "ab": "SAS",
       "nm": "Spurs",
-      "w": 19,
+      "w": 20,
       "l": 5
     },
     {
@@ -141,17 +141,17 @@
     },
     {
       "r": 5,
-      "ab": "MEM",
-      "nm": "Grizzlies",
-      "w": 16,
-      "l": 8
-    },
-    {
-      "r": 6,
       "ab": "POR",
       "nm": "Trail Blazers",
       "w": 15,
       "l": 8
+    },
+    {
+      "r": 6,
+      "ab": "MEM",
+      "nm": "Grizzlies",
+      "w": 16,
+      "l": 9
     },
     {
       "r": 7,
@@ -225,26 +225,26 @@
       "conf": "East"
     },
     "BOS": {
-      "w": 15,
+      "w": 16,
       "l": 8,
       "seed": 2,
-      "conf": "East"
-    },
-    "ATL": {
-      "w": 14,
-      "l": 8,
-      "seed": 3,
       "conf": "East"
     },
     "DET": {
       "w": 14,
       "l": 8,
-      "seed": 4,
+      "seed": 3,
       "conf": "East"
     },
     "MIA": {
       "w": 14,
       "l": 8,
+      "seed": 4,
+      "conf": "East"
+    },
+    "ATL": {
+      "w": 14,
+      "l": 9,
       "seed": 5,
       "conf": "East"
     },
@@ -309,7 +309,7 @@
       "conf": "East"
     },
     "SAS": {
-      "w": 19,
+      "w": 20,
       "l": 5,
       "seed": 1,
       "conf": "West"
@@ -332,15 +332,15 @@
       "seed": 4,
       "conf": "West"
     },
-    "MEM": {
-      "w": 16,
+    "POR": {
+      "w": 15,
       "l": 8,
       "seed": 5,
       "conf": "West"
     },
-    "POR": {
-      "w": 15,
-      "l": 8,
+    "MEM": {
+      "w": 16,
+      "l": 9,
       "seed": 6,
       "conf": "West"
     },
