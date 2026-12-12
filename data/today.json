@@ -1,75 +1,12 @@
 {
-  "updated": "2026-12-12T01:05:31+00:00",
+  "updated": "2026-12-12T08:02:00+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
-  "count": 26,
+  "count": 27,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 197,
+  "injuryCount": 210,
   "games": [
-    {
-      "ha": "SAS",
-      "away": "San Antonio Spurs",
-      "arec": "",
-      "arank": "",
-      "hh": "BOS",
-      "home": "Boston Celtics",
-      "hrec": "",
-      "hrank": "",
-      "tip": 1797037200000,
-      "channel": "League Pass",
-      "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
-      "injuries": [
-        {
-          "p": "Jayden Quaintance",
-          "st": "OUT",
-          "team": "SAS",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-11, SAS@BOS). Prior reporting (2026-12-03): Q"
-        },
-        {
-          "p": "Tobias Harris",
-          "st": "OUT",
-          "team": "SAS",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-11, SAS@BOS). Prior reporting (2026-12-10): Har"
-        },
-        {
-          "p": "Luke Kornet",
-          "st": "OUT",
-          "team": "SAS",
-          "note": "Personal Reasons (2026-12-11, SAS@BOS). Prior reporting (2026-12-10): Kornet (personal) ha"
-        },
-        {
-          "p": "Keldon Johnson",
-          "st": "OUT",
-          "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-11, SAS@BOS). Prior reporting (2026-12-10"
-        },
-        {
-          "p": "Dylan Harper",
-          "st": "AVA",
-          "team": "SAS",
-          "note": "- (2026-12-11, SAS@BOS)."
-        },
-        {
-          "p": "Victor Wembanyama",
-          "st": "AVA",
-          "team": "SAS",
-          "note": "- (2026-12-11, SAS@BOS)."
-        }
-      ],
-      "lineups": {
-        "away": [],
-        "home": []
-      },
-      "players": [],
-      "ref": {},
-      "h2h": ""
-    },
     {
       "ha": "MIL",
       "away": "Milwaukee Bucks",
@@ -318,9 +255,9 @@
         },
         {
           "p": "Justin Edwards",
-          "st": "GTD",
+          "st": "AVA",
           "team": "PHI",
-          "note": "G League - On Assignment (2026-12-12, ORL@PHI)."
+          "note": "- (2026-12-12, ORL@PHI)."
         }
       ],
       "lineups": {
@@ -719,25 +656,31 @@
           "p": "Shaedon Sharpe",
           "st": "OUT",
           "team": "POR",
-          "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams "
+          "note": "Injury/Illness - Right Meniscus Surgery (2026-12-12, ATL@POR). Prior reporting (2026-08-24"
         },
         {
           "p": "Vit Krejci",
           "st": "OUT",
           "team": "POR",
-          "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in"
+          "note": "Injury/Illness - Left Ankle Fracture (2026-12-12, ATL@POR). Prior reporting (2026-11-11): "
         },
         {
           "p": "Damian Lillard",
-          "st": "OUT",
+          "st": "GTD",
           "team": "POR",
-          "note": "Lillard (calf) is out for Thursday's game against Dallas. The Trail Blazers appear to be p"
+          "note": "Injury/Illness - Right Calf Injury Management (2026-12-12, ATL@POR). Prior reporting (2026"
         },
         {
           "p": "Jrue Holiday",
+          "st": "OUT",
+          "team": "POR",
+          "note": "Injury/Illness - Left Shoulder Strain (2026-12-12, ATL@POR). Prior reporting (2026-12-12):"
+        },
+        {
+          "p": "Hansen Yang",
           "st": "GTD",
           "team": "POR",
-          "note": "Holiday (shoulder) is out for Thursday's game in Dallas. This will be Holiday's second str"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-12, ATL@POR)."
         }
       ],
       "lineups": {
@@ -1004,37 +947,31 @@
           "p": "Jayden Quaintance",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-11, SAS@BOS). Prior reporting (2026-12-03): Q"
+          "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks. Quaintance u"
         },
         {
           "p": "Tobias Harris",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-11, SAS@BOS). Prior reporting (2026-12-10): Har"
+          "note": "Harris (calf) has been ruled out for Friday's game against Boston. Harris appears to be ne"
         },
         {
           "p": "Luke Kornet",
           "st": "OUT",
           "team": "SAS",
-          "note": "Personal Reasons (2026-12-11, SAS@BOS). Prior reporting (2026-12-10): Kornet (personal) ha"
+          "note": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston"
         },
         {
           "p": "Keldon Johnson",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-11, SAS@BOS). Prior reporting (2026-12-10"
+          "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of "
         },
         {
-          "p": "Dylan Harper",
-          "st": "AVA",
+          "p": "De'Aaron Fox",
+          "st": "GTD",
           "team": "SAS",
-          "note": "- (2026-12-11, SAS@BOS)."
-        },
-        {
-          "p": "Victor Wembanyama",
-          "st": "AVA",
-          "team": "SAS",
-          "note": "- (2026-12-11, SAS@BOS)."
+          "note": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring inj"
         }
       ],
       "lineups": {
@@ -1290,9 +1227,9 @@
         },
         {
           "p": "Justin Edwards",
-          "st": "GTD",
+          "st": "AVA",
           "team": "PHI",
-          "note": "G League - On Assignment (2026-12-12, ORL@PHI)."
+          "note": "- (2026-12-12, ORL@PHI)."
         },
         {
           "p": "Jonathan Isaac",
@@ -1881,6 +1818,174 @@
           "st": "GTD",
           "team": "LAL",
           "note": "Doncic (calf) has been ruled out for Thursday's game against the Jazz. Doncic will miss hi"
+        }
+      ],
+      "lineups": {
+        "away": [],
+        "home": []
+      },
+      "players": [],
+      "ref": {},
+      "h2h": ""
+    },
+    {
+      "ha": "SAS",
+      "away": "San Antonio Spurs",
+      "arec": "",
+      "arank": "",
+      "hh": "CLE",
+      "home": "Cleveland Cavaliers",
+      "hrec": "",
+      "hrank": "",
+      "tip": 1797382800000,
+      "channel": "League Pass",
+      "national": false,
+      "status": "pre",
+      "hscore": 0,
+      "ascore": 0,
+      "period": 0,
+      "clock": "",
+      "injuries": [
+        {
+          "p": "Jayden Quaintance",
+          "st": "OUT",
+          "team": "SAS",
+          "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks. Quaintance u"
+        },
+        {
+          "p": "Tobias Harris",
+          "st": "OUT",
+          "team": "SAS",
+          "note": "Harris (calf) has been ruled out for Friday's game against Boston. Harris appears to be ne"
+        },
+        {
+          "p": "Luke Kornet",
+          "st": "OUT",
+          "team": "SAS",
+          "note": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston"
+        },
+        {
+          "p": "Keldon Johnson",
+          "st": "OUT",
+          "team": "SAS",
+          "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of "
+        },
+        {
+          "p": "De'Aaron Fox",
+          "st": "GTD",
+          "team": "SAS",
+          "note": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring inj"
+        },
+        {
+          "p": "Nae'Qwan Tomlin",
+          "st": "OUT",
+          "team": "CLE",
+          "note": "Injury/Illness - Low Back Stress Reaction (2026-12-12, GSW@CLE). Prior reporting (2026-11-"
+        },
+        {
+          "p": "Meleek Thomas",
+          "st": "GTD",
+          "team": "CLE",
+          "note": "Injury/Illness - Illness (2026-12-12, GSW@CLE). Prior reporting (2026-12-11): Thomas (illn"
+        },
+        {
+          "p": "Craig Porter",
+          "st": "GTD",
+          "team": "CLE",
+          "note": "Injury/Illness - Illness (2026-12-12, GSW@CLE). Prior reporting (2026-12-11): Porter (illn"
+        },
+        {
+          "p": "Khalifa Diop",
+          "st": "OUT",
+          "team": "CLE",
+          "note": "G League - On Assignment (2026-12-12, GSW@CLE)."
+        },
+        {
+          "p": "Ernest Udeh, Jr.",
+          "st": "OUT",
+          "team": "CLE",
+          "note": "G League - Two-Way (2026-12-12, GSW@CLE)."
+        }
+      ],
+      "lineups": {
+        "away": [],
+        "home": []
+      },
+      "players": [],
+      "ref": {},
+      "h2h": ""
+    },
+    {
+      "ha": "DEN",
+      "away": "Denver Nuggets",
+      "arec": "",
+      "arank": "",
+      "hh": "POR",
+      "home": "Portland Trail Blazers",
+      "hrec": "",
+      "hrank": "",
+      "tip": 1797393600000,
+      "channel": "League Pass",
+      "national": false,
+      "status": "pre",
+      "hscore": 0,
+      "ascore": 0,
+      "period": 0,
+      "clock": "",
+      "injuries": [
+        {
+          "p": "Spencer Jones",
+          "st": "OUT",
+          "team": "DEN",
+          "note": "Injury/Illness - Left Thumb Sprain (2026-12-12, DEN@UTA). Prior reporting (2026-12-02): Jo"
+        },
+        {
+          "p": "DaRon Holmes II",
+          "st": "OUT",
+          "team": "DEN",
+          "note": "G League - On Assignment (2026-12-12, DEN@UTA)."
+        },
+        {
+          "p": "Bryce Hopkins",
+          "st": "OUT",
+          "team": "DEN",
+          "note": "G League - Two-Way (2026-12-12, DEN@UTA)."
+        },
+        {
+          "p": "Cam Whitmore",
+          "st": "OUT",
+          "team": "DEN",
+          "note": "G League - Two-Way (2026-12-12, DEN@UTA)."
+        },
+        {
+          "p": "Shaedon Sharpe",
+          "st": "OUT",
+          "team": "POR",
+          "note": "Injury/Illness - Right Meniscus Surgery (2026-12-12, ATL@POR). Prior reporting (2026-08-24"
+        },
+        {
+          "p": "Vit Krejci",
+          "st": "OUT",
+          "team": "POR",
+          "note": "Injury/Illness - Left Ankle Fracture (2026-12-12, ATL@POR). Prior reporting (2026-11-11): "
+        },
+        {
+          "p": "Damian Lillard",
+          "st": "GTD",
+          "team": "POR",
+          "note": "Injury/Illness - Right Calf Injury Management (2026-12-12, ATL@POR). Prior reporting (2026"
+        },
+        {
+          "p": "Jrue Holiday",
+          "st": "OUT",
+          "team": "POR",
+          "note": "Injury/Illness - Left Shoulder Strain (2026-12-12, ATL@POR). Prior reporting (2026-12-12):"
+        },
+        {
+          "p": "Hansen Yang",
+          "st": "GTD",
+          "team": "POR",
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-12, ATL@POR)."
         }
       ],
       "lineups": {
