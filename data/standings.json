@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:22:54+00:00",
+  "updated": "2026-12-16T19:30:51+00:00",
   "season": 2026,
   "label": "2026-27",
   "error": null,
@@ -148,24 +148,24 @@
     },
     {
       "r": 6,
-      "ab": "POR",
-      "nm": "Trail Blazers",
-      "w": 15,
-      "l": 10
-    },
-    {
-      "r": 7,
       "ab": "DAL",
       "nm": "Mavericks",
       "w": 14,
       "l": 10
     },
     {
-      "r": 8,
+      "r": 7,
       "ab": "DEN",
       "nm": "Nuggets",
-      "w": 13,
+      "w": 14,
       "l": 10
+    },
+    {
+      "r": 8,
+      "ab": "POR",
+      "nm": "Trail Blazers",
+      "w": 15,
+      "l": 11
     },
     {
       "r": 9,
@@ -338,21 +338,21 @@
       "seed": 5,
       "conf": "West"
     },
-    "POR": {
-      "w": 15,
+    "DAL": {
+      "w": 14,
       "l": 10,
       "seed": 6,
       "conf": "West"
     },
-    "DAL": {
+    "DEN": {
       "w": 14,
       "l": 10,
       "seed": 7,
       "conf": "West"
     },
-    "DEN": {
-      "w": 13,
-      "l": 10,
+    "POR": {
+      "w": 15,
+      "l": 11,
       "seed": 8,
       "conf": "West"
     },
