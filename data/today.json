@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T14:38:39+00:00",
+  "updated": "2026-12-18T19:27:58+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 36,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 368,
+  "injuryCount": 393,
   "games": [
     {
       "ha": "OKC",
@@ -134,13 +134,13 @@
           "p": "Miles McBride",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-18, NYK@WAS). Prior reporting (2026-12-15"
+          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-18, NYK@WAS). Prior reporting (2026-12-18"
         },
         {
           "p": "Mohamed Diawara",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-18, NYK@WAS). Prior reporting (2026-12-17): Dia"
+          "note": "Injury/Illness - Left Calf Strain (2026-12-18, NYK@WAS). Prior reporting (2026-12-18): Dia"
         },
         {
           "p": "Tristan Vukcevic",
@@ -171,6 +171,12 @@
           "st": "OUT",
           "team": "WAS",
           "note": "G League - Two-Way (2026-12-18, NYK@WAS)."
+        },
+        {
+          "p": "Alexandre Sarr",
+          "st": "GTD",
+          "team": "WAS",
+          "note": "Injury/Illness - Illness (2026-12-18, NYK@WAS). Prior reporting (2026-12-18): Sarr (illnes"
         }
       ],
       "lineups": {
@@ -231,7 +237,7 @@
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "OUT",
           "team": "GSW",
           "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-18, GSW@TOR). Prior reporting ("
         },
@@ -434,6 +440,12 @@
           "note": "Injury/Illness - Face mask (2026-12-18, ORL@BKN)."
         },
         {
+          "p": "Wendell Carter Jr.",
+          "st": "GTD",
+          "team": "ORL",
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-18, ORL@BKN). Prior reporting (2026-12-18): Ca"
+        },
+        {
           "p": "Nolan Traor\u00e9",
           "st": "OUT",
           "team": "BKN",
@@ -441,9 +453,9 @@
         },
         {
           "p": "Moritz Wagner",
-          "st": "GTD",
+          "st": "AVA",
           "team": "BKN",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-18, ORL@BKN). Prior reporting (2026-"
+          "note": "Injury/Illness - Left Knee Injury Management (2026-12-18, ORL@BKN)."
         },
         {
           "p": "Joshua Jefferson",
@@ -468,6 +480,12 @@
           "st": "OUT",
           "team": "BKN",
           "note": "G League - On Assignment (2026-12-18, ORL@BKN)."
+        },
+        {
+          "p": "Egor Demin",
+          "st": "GTD",
+          "team": "BKN",
+          "note": "Injury/Illness - Illness (2026-12-18, ORL@BKN). Prior reporting (2026-12-18): Demin (illne"
         }
       ],
       "lineups": {
@@ -534,15 +552,15 @@
         },
         {
           "p": "Paul Reed",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, CLE@DET). Prior reporting (2026-12-17): R"
+          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, CLE@DET). Prior reporting (2026-12-18): R"
         },
         {
           "p": "Javonte Green",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
-          "note": "Injury/Illness - Left Adductor Strain (2026-12-18, CLE@DET). Prior reporting (2026-12-17):"
+          "note": "Injury/Illness - Left Adductor Strain (2026-12-18, CLE@DET). Prior reporting (2026-12-18):"
         },
         {
           "p": "Isaiah Joe",
@@ -552,6 +570,12 @@
         },
         {
           "p": "Ugonna Onyenso",
+          "st": "OUT",
+          "team": "DET",
+          "note": "G League - Two-Way (2026-12-18, CLE@DET)."
+        },
+        {
+          "p": "Isaac Jones",
           "st": "OUT",
           "team": "DET",
           "note": "G League - Two-Way (2026-12-18, CLE@DET)."
@@ -612,6 +636,30 @@
           "st": "AVA",
           "team": "MIA",
           "note": "Injury/Illness - Left Ankle Sprain (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Vladislav Goldin",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "G League - Two-Way (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Keshad Johnson",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "G League - Two-Way (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Davion Mitchell",
+          "st": "GTD",
+          "team": "MIA",
+          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-18, LAC@MIA). Prior reporting (2026"
+        },
+        {
+          "p": "Andrew Wiggins",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "Personal Reasons (2026-12-18, LAC@MIA). Prior reporting (2026-12-18): Wiggins (personal) i"
         }
       ],
       "lineups": {
@@ -759,9 +807,9 @@
         },
         {
           "p": "Kyle Kuzma",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIL",
-          "note": "Injury/Illness - Right Adductor Injury Management (2026-12-18, PHX@MIL). Prior reporting ("
+          "note": "Injury/Illness - Right Adductor Injury Management (2026-12-18, PHX@MIL)."
         },
         {
           "p": "Jaime Jaquez Jr.",
@@ -771,9 +819,9 @@
         },
         {
           "p": "Nate Ament",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
-          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-18, PHX@MIL). Prior reporting (2026-12-17): A"
+          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): A"
         },
         {
           "p": "Kam Jones",
@@ -798,6 +846,12 @@
           "st": "GTD",
           "team": "MIL",
           "note": "Injury/Illness - Right Foot Soreness (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): "
+        },
+        {
+          "p": "Caris LeVert",
+          "st": "GTD",
+          "team": "MIL",
+          "note": "Injury/Illness - Left Knee Soreness (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): L"
         }
       ],
       "lineups": {
@@ -864,15 +918,15 @@
         },
         {
           "p": "Terrence Shannon Jr.",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Left Wrist Contusion (2026-12-18, LAL@MIN). Prior reporting (2026-12-17):"
+          "note": "Injury/Illness - Left Wrist Contusion (2026-12-18, LAL@MIN). Prior reporting (2026-12-18):"
         },
         {
           "p": "Nah'Shon Hyland",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIN",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, LAL@MIN). Prior reporting (2026-12-17): H"
+          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, LAL@MIN)."
         },
         {
           "p": "Isaiah Evans",
@@ -882,9 +936,9 @@
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIN",
-          "note": "Injury/Illness - Right Foot Inflammation / Soreness (2026-12-18, LAL@MIN). Prior reporting"
+          "note": "Injury/Illness - Right Foot Inflammation / Soreness (2026-12-18, LAL@MIN)."
         }
       ],
       "lineups": {
@@ -969,9 +1023,9 @@
         },
         {
           "p": "Bryce McGowens",
-          "st": "GTD",
+          "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Flu-Like Symptoms (2026-12-18, SAC@NOP). Prior reporting (2026-12-17): Mc"
+          "note": "Injury/Illness - Flu-Like Symptoms (2026-12-18, SAC@NOP). Prior reporting (2026-12-18): Mc"
         },
         {
           "p": "Jaron Pierre Jr.",
@@ -1233,6 +1287,12 @@
           "st": "AVA",
           "team": "ORL",
           "note": "Injury/Illness - Face mask (2026-12-18, ORL@BKN)."
+        },
+        {
+          "p": "Wendell Carter Jr.",
+          "st": "GTD",
+          "team": "ORL",
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-18, ORL@BKN). Prior reporting (2026-12-18): Ca"
         },
         {
           "p": "Henri Veesaar",
@@ -1502,6 +1562,12 @@
           "note": "G League - Two-Way (2026-12-18, NYK@WAS)."
         },
         {
+          "p": "Alexandre Sarr",
+          "st": "GTD",
+          "team": "WAS",
+          "note": "Injury/Illness - Illness (2026-12-18, NYK@WAS). Prior reporting (2026-12-18): Sarr (illnes"
+        },
+        {
           "p": "Nolan Traor\u00e9",
           "st": "OUT",
           "team": "BKN",
@@ -1509,9 +1575,9 @@
         },
         {
           "p": "Moritz Wagner",
-          "st": "GTD",
+          "st": "AVA",
           "team": "BKN",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-18, ORL@BKN). Prior reporting (2026-"
+          "note": "Injury/Illness - Left Knee Injury Management (2026-12-18, ORL@BKN)."
         },
         {
           "p": "Joshua Jefferson",
@@ -1536,6 +1602,12 @@
           "st": "OUT",
           "team": "BKN",
           "note": "G League - On Assignment (2026-12-18, ORL@BKN)."
+        },
+        {
+          "p": "Egor Demin",
+          "st": "GTD",
+          "team": "BKN",
+          "note": "Injury/Illness - Illness (2026-12-18, ORL@BKN). Prior reporting (2026-12-18): Demin (illne"
         }
       ],
       "lineups": {
@@ -1860,6 +1932,30 @@
           "st": "AVA",
           "team": "MIA",
           "note": "Injury/Illness - Left Ankle Sprain (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Vladislav Goldin",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "G League - Two-Way (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Keshad Johnson",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "G League - Two-Way (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Davion Mitchell",
+          "st": "GTD",
+          "team": "MIA",
+          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-18, LAC@MIA). Prior reporting (2026"
+        },
+        {
+          "p": "Andrew Wiggins",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "Personal Reasons (2026-12-18, LAC@MIA). Prior reporting (2026-12-18): Wiggins (personal) i"
         }
       ],
       "lineups": {
@@ -2031,9 +2127,9 @@
         },
         {
           "p": "Bryce McGowens",
-          "st": "GTD",
+          "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Flu-Like Symptoms (2026-12-18, SAC@NOP). Prior reporting (2026-12-17): Mc"
+          "note": "Injury/Illness - Flu-Like Symptoms (2026-12-18, SAC@NOP). Prior reporting (2026-12-18): Mc"
         },
         {
           "p": "Jaron Pierre Jr.",
@@ -2088,15 +2184,15 @@
         },
         {
           "p": "Paul Reed",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, CLE@DET). Prior reporting (2026-12-17): R"
+          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, CLE@DET). Prior reporting (2026-12-18): R"
         },
         {
           "p": "Javonte Green",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
-          "note": "Injury/Illness - Left Adductor Strain (2026-12-18, CLE@DET). Prior reporting (2026-12-17):"
+          "note": "Injury/Illness - Left Adductor Strain (2026-12-18, CLE@DET). Prior reporting (2026-12-18):"
         },
         {
           "p": "Isaiah Joe",
@@ -2106,6 +2202,12 @@
         },
         {
           "p": "Ugonna Onyenso",
+          "st": "OUT",
+          "team": "DET",
+          "note": "G League - Two-Way (2026-12-18, CLE@DET)."
+        },
+        {
+          "p": "Isaac Jones",
           "st": "OUT",
           "team": "DET",
           "note": "G League - Two-Way (2026-12-18, CLE@DET)."
@@ -2205,7 +2307,7 @@
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "OUT",
           "team": "GSW",
           "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-18, GSW@TOR). Prior reporting ("
         },
@@ -2217,9 +2319,9 @@
         },
         {
           "p": "Kyle Kuzma",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIL",
-          "note": "Injury/Illness - Right Adductor Injury Management (2026-12-18, PHX@MIL). Prior reporting ("
+          "note": "Injury/Illness - Right Adductor Injury Management (2026-12-18, PHX@MIL)."
         },
         {
           "p": "Jaime Jaquez Jr.",
@@ -2229,9 +2331,9 @@
         },
         {
           "p": "Nate Ament",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
-          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-18, PHX@MIL). Prior reporting (2026-12-17): A"
+          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): A"
         },
         {
           "p": "Kam Jones",
@@ -2256,6 +2358,12 @@
           "st": "GTD",
           "team": "MIL",
           "note": "Injury/Illness - Right Foot Soreness (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): "
+        },
+        {
+          "p": "Caris LeVert",
+          "st": "GTD",
+          "team": "MIL",
+          "note": "Injury/Illness - Left Knee Soreness (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): L"
         }
       ],
       "lineups": {
@@ -2450,13 +2558,13 @@
           "p": "Miles McBride",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-18, NYK@WAS). Prior reporting (2026-12-15"
+          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-18, NYK@WAS). Prior reporting (2026-12-18"
         },
         {
           "p": "Mohamed Diawara",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-18, NYK@WAS). Prior reporting (2026-12-17): Dia"
+          "note": "Injury/Illness - Left Calf Strain (2026-12-18, NYK@WAS). Prior reporting (2026-12-18): Dia"
         },
         {
           "p": "Nae'Qwan Tomlin",
@@ -2574,6 +2682,12 @@
           "st": "AVA",
           "team": "ORL",
           "note": "Injury/Illness - Face mask (2026-12-18, ORL@BKN)."
+        },
+        {
+          "p": "Wendell Carter Jr.",
+          "st": "GTD",
+          "team": "ORL",
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-18, ORL@BKN). Prior reporting (2026-12-18): Ca"
         }
       ],
       "lineups": {
@@ -2640,9 +2754,9 @@
         },
         {
           "p": "Moritz Wagner",
-          "st": "GTD",
+          "st": "AVA",
           "team": "BKN",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-18, ORL@BKN). Prior reporting (2026-"
+          "note": "Injury/Illness - Left Knee Injury Management (2026-12-18, ORL@BKN)."
         },
         {
           "p": "Joshua Jefferson",
@@ -2667,6 +2781,12 @@
           "st": "OUT",
           "team": "BKN",
           "note": "G League - On Assignment (2026-12-18, ORL@BKN)."
+        },
+        {
+          "p": "Egor Demin",
+          "st": "GTD",
+          "team": "BKN",
+          "note": "Injury/Illness - Illness (2026-12-18, ORL@BKN). Prior reporting (2026-12-18): Demin (illne"
         }
       ],
       "lineups": {
@@ -2736,6 +2856,30 @@
           "st": "AVA",
           "team": "MIA",
           "note": "Injury/Illness - Left Ankle Sprain (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Vladislav Goldin",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "G League - Two-Way (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Keshad Johnson",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "G League - Two-Way (2026-12-18, LAC@MIA)."
+        },
+        {
+          "p": "Davion Mitchell",
+          "st": "GTD",
+          "team": "MIA",
+          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-18, LAC@MIA). Prior reporting (2026"
+        },
+        {
+          "p": "Andrew Wiggins",
+          "st": "OUT",
+          "team": "MIA",
+          "note": "Personal Reasons (2026-12-18, LAC@MIA). Prior reporting (2026-12-18): Wiggins (personal) i"
         }
       ],
       "lineups": {
@@ -2808,15 +2952,15 @@
         },
         {
           "p": "Terrence Shannon Jr.",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Left Wrist Contusion (2026-12-18, LAL@MIN). Prior reporting (2026-12-17):"
+          "note": "Injury/Illness - Left Wrist Contusion (2026-12-18, LAL@MIN). Prior reporting (2026-12-18):"
         },
         {
           "p": "Nah'Shon Hyland",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIN",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, LAL@MIN). Prior reporting (2026-12-17): H"
+          "note": "Injury/Illness - Right Ankle Sprain (2026-12-18, LAL@MIN)."
         },
         {
           "p": "Isaiah Evans",
@@ -2826,9 +2970,9 @@
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIN",
-          "note": "Injury/Illness - Right Foot Inflammation / Soreness (2026-12-18, LAL@MIN). Prior reporting"
+          "note": "Injury/Illness - Right Foot Inflammation / Soreness (2026-12-18, LAL@MIN)."
         }
       ],
       "lineups": {
@@ -2919,9 +3063,9 @@
         },
         {
           "p": "Bryce McGowens",
-          "st": "GTD",
+          "st": "OUT",
           "team": "NOP",
-          "note": "Injury/Illness - Flu-Like Symptoms (2026-12-18, SAC@NOP). Prior reporting (2026-12-17): Mc"
+          "note": "Injury/Illness - Flu-Like Symptoms (2026-12-18, SAC@NOP). Prior reporting (2026-12-18): Mc"
         },
         {
           "p": "Jaron Pierre Jr.",
@@ -2970,9 +3114,9 @@
         },
         {
           "p": "Kyle Kuzma",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIL",
-          "note": "Injury/Illness - Right Adductor Injury Management (2026-12-18, PHX@MIL). Prior reporting ("
+          "note": "Injury/Illness - Right Adductor Injury Management (2026-12-18, PHX@MIL)."
         },
         {
           "p": "Jaime Jaquez Jr.",
@@ -2982,9 +3126,9 @@
         },
         {
           "p": "Nate Ament",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
-          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-18, PHX@MIL). Prior reporting (2026-12-17): A"
+          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): A"
         },
         {
           "p": "Kam Jones",
@@ -3009,6 +3153,12 @@
           "st": "GTD",
           "team": "MIL",
           "note": "Injury/Illness - Right Foot Soreness (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): "
+        },
+        {
+          "p": "Caris LeVert",
+          "st": "GTD",
+          "team": "MIL",
+          "note": "Injury/Illness - Left Knee Soreness (2026-12-18, PHX@MIL). Prior reporting (2026-12-18): L"
         },
         {
           "p": "Jayden Quaintance",
