@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T01:21:39+00:00",
+  "updated": "2026-12-20T03:24:03+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 27,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 326,
+  "injuryCount": 304,
   "games": [
     {
       "ha": "POR",
@@ -19,95 +19,35 @@
       "tip": 1797721200000,
       "channel": "League Pass",
       "national": false,
-      "status": "in",
-      "hscore": 106,
-      "ascore": 103,
-      "period": 4,
-      "clock": "Q4 :07.6",
+      "status": "post",
+      "hscore": 108,
+      "ascore": 119,
+      "period": 5,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Shaedon Sharpe",
           "st": "OUT",
           "team": "POR",
-          "note": "Injury/Illness - Right Meniscus Surgery (2026-12-19, POR@CHA). Prior reporting (2026-08-24"
+          "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams "
         },
         {
           "p": "Vit Krejci",
           "st": "OUT",
           "team": "POR",
-          "note": "Injury/Illness - Left Ankle Fracture (2026-12-19, POR@CHA). Prior reporting (2026-11-11): "
+          "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in"
         },
         {
           "p": "Damian Lillard",
           "st": "OUT",
           "team": "POR",
-          "note": "Injury/Illness - Right Calf Injury Management (2026-12-19, POR@CHA). Prior reporting (2026"
-        },
-        {
-          "p": "Jrue Holiday",
-          "st": "AVA",
-          "team": "POR",
-          "note": "Injury/Illness - Left Shoulder Strain (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Hansen Yang",
-          "st": "AVA",
-          "team": "POR",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "John Tonje",
-          "st": "OUT",
-          "team": "POR",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Chris Youngblood",
-          "st": "OUT",
-          "team": "POR",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
+          "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of "
         },
         {
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Hamstring Strain (2026-12-19, POR@CHA). Prior reporting (2026-12-10)"
-        },
-        {
-          "p": "Brandon Miller",
-          "st": "AVA",
-          "team": "CHA",
-          "note": "Injury/Illness - Concussion-like symptoms (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Michael Ajayi",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Kylan Boswell",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "PJ Hall",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Liam McNeeley",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Hannes Steinbach",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-19, POR@CHA)."
+          "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com rep"
         }
       ],
       "lineups": {
@@ -130,89 +70,83 @@
       "tip": 1797724800000,
       "channel": "League Pass",
       "national": false,
-      "status": "in",
-      "hscore": 57,
-      "ascore": 50,
-      "period": 2,
-      "clock": "Half",
+      "status": "post",
+      "hscore": 99,
+      "ascore": 91,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Jonathan Isaac",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-19, ORL@ATL). Prior reporting (2026-"
+          "note": "Isaac (knee) won't play Wednesday versus the Cavs. The Magic have not provided any updates"
         },
         {
           "p": "Izaiyah Nelson",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Ankle injury recovery (2026-12-19, ORL@ATL). Prior reporting (2026-1"
+          "note": "Nelson recently underwent a second surgery on his left ankle and is without a timetable fo"
         },
         {
           "p": "Noah Penda",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Right Partially torn hamstring (2026-12-19, ORL@ATL). Prior reporting (20"
+          "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland. Penda continu"
         },
         {
           "p": "Paolo Banchero",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Right High Ankle Sprain (2026-12-19, ORL@ATL). Prior reporting (2026-12-1"
+          "note": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers. Banc"
         },
         {
           "p": "Franz Wagner",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-19, ORL@ATL). Prior reporting (2026-12-13): Wa"
+          "note": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major inj"
         },
         {
-          "p": "Wendell Carter Jr.",
-          "st": "AVA",
+          "p": "Goga Bitadze",
+          "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-19, ORL@ATL)."
+          "note": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not "
         },
         {
           "p": "Henri Veesaar",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-19, ORL@ATL). Prior reporting (2026-0"
+          "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, th"
         },
         {
           "p": "Mouhamed Gueye",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Foot Fracture (2026-12-19, ORL@ATL). Prior reporting (2026-12-16): A"
+          "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday. Gueye "
         },
         {
           "p": "Asa Newell",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Great Toe Surgery (2026-12-19, ORL@ATL). Prior reporting (2026-11-17"
+          "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he wi"
         },
         {
           "p": "CJ McCollum",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-19, ORL@ATL). Prior reporting (2026-12-15): The"
+          "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities a"
         },
         {
           "p": "Jalen Johnson",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-19, ORL@ATL). Prior reporting (2026-12-14): J"
+          "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kev"
         },
         {
           "p": "Aaron Wiggins",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy (2026-12-19, ORL@ATL). Prior repo"
-        },
-        {
-          "p": "Rafael Castro",
-          "st": "OUT",
-          "team": "ATL",
-          "note": "G League - Two-Way (2026-12-19, ORL@ATL)."
+          "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14"
         }
       ],
       "lineups": {
@@ -236,10 +170,10 @@
       "channel": "League Pass",
       "national": false,
       "status": "in",
-      "hscore": 20,
-      "ascore": 5,
-      "period": 1,
-      "clock": "Q1 6:26",
+      "hscore": 126,
+      "ascore": 105,
+      "period": 4,
+      "clock": "Q4 1:11",
       "injuries": [
         {
           "p": "Caleb Wilson",
@@ -370,11 +304,11 @@
       "tip": 1797732000000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 60,
+      "ascore": 61,
+      "period": 2,
+      "clock": "Half",
       "injuries": [
         {
           "p": "Bronny James",
@@ -968,43 +902,37 @@
           "p": "Henri Veesaar",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-19, ORL@ATL). Prior reporting (2026-0"
+          "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, th"
         },
         {
           "p": "Mouhamed Gueye",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Foot Fracture (2026-12-19, ORL@ATL). Prior reporting (2026-12-16): A"
+          "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday. Gueye "
         },
         {
           "p": "Asa Newell",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Great Toe Surgery (2026-12-19, ORL@ATL). Prior reporting (2026-11-17"
+          "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he wi"
         },
         {
           "p": "CJ McCollum",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-19, ORL@ATL). Prior reporting (2026-12-15): The"
+          "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities a"
         },
         {
           "p": "Jalen Johnson",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-19, ORL@ATL). Prior reporting (2026-12-14): J"
+          "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kev"
         },
         {
           "p": "Aaron Wiggins",
           "st": "OUT",
           "team": "ATL",
-          "note": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy (2026-12-19, ORL@ATL). Prior repo"
-        },
-        {
-          "p": "Rafael Castro",
-          "st": "OUT",
-          "team": "ATL",
-          "note": "G League - Two-Way (2026-12-19, ORL@ATL)."
+          "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14"
         }
       ],
       "lineups": {
@@ -1388,25 +1316,25 @@
           "p": "Aaron Gordon",
           "st": "OUT",
           "team": "LAC",
-          "note": "Return to Competition Reconditioning (2026-12-20, IND@LAC). Prior reporting (2026-12-19): "
+          "note": "Return to Competition Reconditioning (2026-12-20, IND@LAC). Prior reporting (2026-12-20): "
         },
         {
           "p": "Brandon Ingram",
           "st": "GTD",
           "team": "LAC",
-          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-19): Ingra"
+          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-20): Ingra"
         },
         {
           "p": "Isaiah Jackson",
           "st": "GTD",
           "team": "LAC",
-          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-19): Jacks"
+          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-20): Jacks"
         },
         {
           "p": "Yanic Konan Niederhauser",
           "st": "GTD",
           "team": "LAC",
-          "note": "Injury/Illness - Right Toe Injury Management (2026-12-20, IND@LAC)."
+          "note": "Injury/Illness - Right Toe Injury Management (2026-12-20, IND@LAC). Prior reporting (2026-"
         }
       ],
       "lineups": {
@@ -1451,43 +1379,7 @@
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Hamstring Strain (2026-12-19, POR@CHA). Prior reporting (2026-12-10)"
-        },
-        {
-          "p": "Brandon Miller",
-          "st": "AVA",
-          "team": "CHA",
-          "note": "Injury/Illness - Concussion-like symptoms (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Michael Ajayi",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Kylan Boswell",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "PJ Hall",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Liam McNeeley",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Hannes Steinbach",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - On Assignment (2026-12-19, POR@CHA)."
+          "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com rep"
         }
       ],
       "lineups": {
@@ -1625,37 +1517,37 @@
           "p": "Jonathan Isaac",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Knee Injury Management (2026-12-19, ORL@ATL). Prior reporting (2026-"
+          "note": "Isaac (knee) won't play Wednesday versus the Cavs. The Magic have not provided any updates"
         },
         {
           "p": "Izaiyah Nelson",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Ankle injury recovery (2026-12-19, ORL@ATL). Prior reporting (2026-1"
+          "note": "Nelson recently underwent a second surgery on his left ankle and is without a timetable fo"
         },
         {
           "p": "Noah Penda",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Right Partially torn hamstring (2026-12-19, ORL@ATL). Prior reporting (20"
+          "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland. Penda continu"
         },
         {
           "p": "Paolo Banchero",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Right High Ankle Sprain (2026-12-19, ORL@ATL). Prior reporting (2026-12-1"
+          "note": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers. Banc"
         },
         {
           "p": "Franz Wagner",
           "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-19, ORL@ATL). Prior reporting (2026-12-13): Wa"
+          "note": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major inj"
         },
         {
-          "p": "Wendell Carter Jr.",
-          "st": "AVA",
+          "p": "Goga Bitadze",
+          "st": "OUT",
           "team": "ORL",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-19, ORL@ATL)."
+          "note": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not "
         }
       ],
       "lineups": {
@@ -1688,43 +1580,19 @@
           "p": "Shaedon Sharpe",
           "st": "OUT",
           "team": "POR",
-          "note": "Injury/Illness - Right Meniscus Surgery (2026-12-19, POR@CHA). Prior reporting (2026-08-24"
+          "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams "
         },
         {
           "p": "Vit Krejci",
           "st": "OUT",
           "team": "POR",
-          "note": "Injury/Illness - Left Ankle Fracture (2026-12-19, POR@CHA). Prior reporting (2026-11-11): "
+          "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in"
         },
         {
           "p": "Damian Lillard",
           "st": "OUT",
           "team": "POR",
-          "note": "Injury/Illness - Right Calf Injury Management (2026-12-19, POR@CHA). Prior reporting (2026"
-        },
-        {
-          "p": "Jrue Holiday",
-          "st": "AVA",
-          "team": "POR",
-          "note": "Injury/Illness - Left Shoulder Strain (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Hansen Yang",
-          "st": "AVA",
-          "team": "POR",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "John Tonje",
-          "st": "OUT",
-          "team": "POR",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
-        },
-        {
-          "p": "Chris Youngblood",
-          "st": "OUT",
-          "team": "POR",
-          "note": "G League - Two-Way (2026-12-19, POR@CHA)."
+          "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of "
         },
         {
           "p": "Nolan Traor\u00e9",
@@ -2324,25 +2192,25 @@
           "p": "Aaron Gordon",
           "st": "OUT",
           "team": "LAC",
-          "note": "Return to Competition Reconditioning (2026-12-20, IND@LAC). Prior reporting (2026-12-19): "
+          "note": "Return to Competition Reconditioning (2026-12-20, IND@LAC). Prior reporting (2026-12-20): "
         },
         {
           "p": "Brandon Ingram",
           "st": "GTD",
           "team": "LAC",
-          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-19): Ingra"
+          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-20): Ingra"
         },
         {
           "p": "Isaiah Jackson",
           "st": "GTD",
           "team": "LAC",
-          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-19): Jacks"
+          "note": "Injury/Illness - Head Contusion (2026-12-20, IND@LAC). Prior reporting (2026-12-20): Jacks"
         },
         {
           "p": "Yanic Konan Niederhauser",
           "st": "GTD",
           "team": "LAC",
-          "note": "Injury/Illness - Right Toe Injury Management (2026-12-20, IND@LAC)."
+          "note": "Injury/Illness - Right Toe Injury Management (2026-12-20, IND@LAC). Prior reporting (2026-"
         }
       ],
       "lineups": {
