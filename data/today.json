@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T14:01:39+00:00",
+  "updated": "2026-12-20T18:41:48+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 38,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 390,
+  "injuryCount": 396,
   "games": [
     {
       "ha": "WAS",
@@ -261,7 +261,7 @@
         },
         {
           "p": "Cameron Boozer",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MEM",
           "note": "Injury/Illness - Right Medial Ankle Sprain (2026-12-20, PHX@MEM). Prior reporting (2026-12"
         },
@@ -423,15 +423,15 @@
         },
         {
           "p": "Davion Mitchell",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIA",
-          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-20, SAC@MIA). Prior reporting (2026"
+          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-20, SAC@MIA)."
         },
         {
           "p": "Andrew Wiggins",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIA",
-          "note": "Personal Reasons (2026-12-20, SAC@MIA). Prior reporting (2026-12-19): Wiggins (personal) i"
+          "note": "Personal Reasons (2026-12-20, SAC@MIA)."
         },
         {
           "p": "Vladislav Goldin",
@@ -518,37 +518,43 @@
           "p": "Henri Veesaar",
           "st": "OUT",
           "team": "ATL",
-          "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, th"
+          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-20, OKC@ATL). Prior reporting (2026-0"
         },
         {
           "p": "Mouhamed Gueye",
           "st": "OUT",
           "team": "ATL",
-          "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday. Gueye "
+          "note": "Injury/Illness - Left Foot Fracture (2026-12-20, OKC@ATL). Prior reporting (2026-12-16): A"
         },
         {
           "p": "Asa Newell",
           "st": "OUT",
           "team": "ATL",
-          "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he wi"
+          "note": "Injury/Illness - Left Great Toe Surgery (2026-12-20, OKC@ATL). Prior reporting (2026-11-17"
         },
         {
           "p": "CJ McCollum",
           "st": "OUT",
           "team": "ATL",
-          "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities a"
+          "note": "Injury/Illness - Left Calf Strain (2026-12-20, OKC@ATL). Prior reporting (2026-12-15): The"
         },
         {
           "p": "Jalen Johnson",
           "st": "OUT",
           "team": "ATL",
-          "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kev"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-20, OKC@ATL). Prior reporting (2026-12-14): Jo"
         },
         {
           "p": "Aaron Wiggins",
           "st": "OUT",
           "team": "ATL",
-          "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14"
+          "note": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy (2026-12-20, OKC@ATL). Prior repo"
+        },
+        {
+          "p": "Rafael Castro",
+          "st": "GTD",
+          "team": "ATL",
+          "note": "G League - Two-Way (2026-12-20, OKC@ATL)."
         }
       ],
       "lineups": {
@@ -708,13 +714,13 @@
         },
         {
           "p": "Jalen Duren",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
           "note": "Injury/Illness - Right Hamstring Tightness / Soreness (2026-12-20, DET@BOS). Prior reporti"
         },
         {
           "p": "Isaac Jones",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
           "note": "G League - Two-Way (2026-12-20, DET@BOS)."
         },
@@ -837,13 +843,13 @@
         },
         {
           "p": "Nate Ament",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
-          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-20, GSW@MIL). Prior reporting (2026-12-19): A"
+          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-20, GSW@MIL). Prior reporting (2026-12-20): A"
         },
         {
           "p": "Caris LeVert",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
           "note": "Injury/Illness - Left Patellar Tendinopathy (2026-12-20, GSW@MIL). Prior reporting (2026-1"
         },
@@ -990,6 +996,18 @@
           "st": "GTD",
           "team": "PHI",
           "note": "Walker (illness) is out Thursday against Dallas. Philadelphia will be without a depth forw"
+        },
+        {
+          "p": "Dominick Barlow",
+          "st": "GTD",
+          "team": "PHI",
+          "note": "Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports. Joel Em"
+        },
+        {
+          "p": "Joel Embiid",
+          "st": "GTD",
+          "team": "PHI",
+          "note": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com"
         },
         {
           "p": "Kon Knueppel",
@@ -1161,7 +1179,7 @@
         },
         {
           "p": "Goga Bitadze",
-          "st": "OUT",
+          "st": "GTD",
           "team": "ORL",
           "note": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not "
         }
@@ -1275,27 +1293,27 @@
         },
         {
           "p": "Noa Essengue",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHI",
           "note": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. John"
         },
         {
           "p": "Jalen Smith",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHI",
           "note": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of"
         },
         {
           "p": "Davion Mitchell",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIA",
-          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-20, SAC@MIA). Prior reporting (2026"
+          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-20, SAC@MIA)."
         },
         {
           "p": "Andrew Wiggins",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIA",
-          "note": "Personal Reasons (2026-12-20, SAC@MIA). Prior reporting (2026-12-19): Wiggins (personal) i"
+          "note": "Personal Reasons (2026-12-20, SAC@MIA)."
         },
         {
           "p": "Vladislav Goldin",
@@ -1370,7 +1388,7 @@
           "p": "Donte DiVincenzo",
           "st": "OUT",
           "team": "MIN",
-          "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+          "note": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's pract"
         },
         {
           "p": "Anthony Edwards",
@@ -1431,7 +1449,7 @@
         },
         {
           "p": "Cameron Boozer",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MEM",
           "note": "Injury/Illness - Right Medial Ankle Sprain (2026-12-20, PHX@MEM). Prior reporting (2026-12"
         },
@@ -1542,13 +1560,13 @@
         },
         {
           "p": "Nate Ament",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
-          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-20, GSW@MIL). Prior reporting (2026-12-19): A"
+          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-20, GSW@MIL). Prior reporting (2026-12-20): A"
         },
         {
           "p": "Caris LeVert",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
           "note": "Injury/Illness - Left Patellar Tendinopathy (2026-12-20, GSW@MIL). Prior reporting (2026-1"
         },
@@ -1659,19 +1677,19 @@
         },
         {
           "p": "Matisse Thybulle",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAL",
           "note": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of S"
         },
         {
           "p": "Luka Doncic",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAL",
           "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf cont"
         },
         {
           "p": "Adou Thiero",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAL",
           "note": "Thiero (face) is out for Saturday's game against the Nuggets. With Thiero unavailable, Jar"
         }
@@ -1704,7 +1722,7 @@
       "injuries": [
         {
           "p": "Trevon Brazile",
-          "st": "OUT",
+          "st": "GTD",
           "team": "DEN",
           "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb spr"
         },
@@ -1908,13 +1926,13 @@
         },
         {
           "p": "Jalen Duren",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
           "note": "Injury/Illness - Right Hamstring Tightness / Soreness (2026-12-20, DET@BOS). Prior reporti"
         },
         {
           "p": "Isaac Jones",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
           "note": "G League - Two-Way (2026-12-20, DET@BOS)."
         },
@@ -2025,7 +2043,7 @@
         },
         {
           "p": "Kyrie Irving",
-          "st": "OUT",
+          "st": "GTD",
           "team": "DAL",
           "note": "Irving (knee) has been ruled out for Saturday's game against the Bulls. Irving will miss a"
         },
@@ -2124,13 +2142,13 @@
         },
         {
           "p": "Jalen Duren",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
           "note": "Injury/Illness - Right Hamstring Tightness / Soreness (2026-12-20, DET@BOS). Prior reporti"
         },
         {
           "p": "Isaac Jones",
-          "st": "GTD",
+          "st": "OUT",
           "team": "DET",
           "note": "G League - Two-Way (2026-12-20, DET@BOS)."
         },
@@ -2144,37 +2162,43 @@
           "p": "Henri Veesaar",
           "st": "OUT",
           "team": "ATL",
-          "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, th"
+          "note": "Injury/Illness - Right ACL Repair / Surgery (2026-12-20, OKC@ATL). Prior reporting (2026-0"
         },
         {
           "p": "Mouhamed Gueye",
           "st": "OUT",
           "team": "ATL",
-          "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday. Gueye "
+          "note": "Injury/Illness - Left Foot Fracture (2026-12-20, OKC@ATL). Prior reporting (2026-12-16): A"
         },
         {
           "p": "Asa Newell",
           "st": "OUT",
           "team": "ATL",
-          "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he wi"
+          "note": "Injury/Illness - Left Great Toe Surgery (2026-12-20, OKC@ATL). Prior reporting (2026-11-17"
         },
         {
           "p": "CJ McCollum",
           "st": "OUT",
           "team": "ATL",
-          "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities a"
+          "note": "Injury/Illness - Left Calf Strain (2026-12-20, OKC@ATL). Prior reporting (2026-12-15): The"
         },
         {
           "p": "Jalen Johnson",
           "st": "OUT",
           "team": "ATL",
-          "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kev"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-20, OKC@ATL). Prior reporting (2026-12-14): Jo"
         },
         {
           "p": "Aaron Wiggins",
           "st": "OUT",
           "team": "ATL",
-          "note": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14"
+          "note": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy (2026-12-20, OKC@ATL). Prior repo"
+        },
+        {
+          "p": "Rafael Castro",
+          "st": "GTD",
+          "team": "ATL",
+          "note": "G League - Two-Way (2026-12-20, OKC@ATL)."
         }
       ],
       "lineups": {
@@ -2241,7 +2265,7 @@
         },
         {
           "p": "Goga Bitadze",
-          "st": "OUT",
+          "st": "GTD",
           "team": "ORL",
           "note": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not "
         }
@@ -2535,27 +2559,27 @@
         },
         {
           "p": "Noa Essengue",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHI",
           "note": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. John"
         },
         {
           "p": "Jalen Smith",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHI",
           "note": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of"
         },
         {
           "p": "Davion Mitchell",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIA",
-          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-20, SAC@MIA). Prior reporting (2026"
+          "note": "Injury/Illness - Bilateral Hamstring Soreness (2026-12-20, SAC@MIA)."
         },
         {
           "p": "Andrew Wiggins",
-          "st": "GTD",
+          "st": "AVA",
           "team": "MIA",
-          "note": "Personal Reasons (2026-12-20, SAC@MIA). Prior reporting (2026-12-19): Wiggins (personal) i"
+          "note": "Personal Reasons (2026-12-20, SAC@MIA)."
         },
         {
           "p": "Vladislav Goldin",
@@ -2712,6 +2736,18 @@
           "st": "GTD",
           "team": "PHI",
           "note": "Walker (illness) is out Thursday against Dallas. Philadelphia will be without a depth forw"
+        },
+        {
+          "p": "Dominick Barlow",
+          "st": "GTD",
+          "team": "PHI",
+          "note": "Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports. Joel Em"
+        },
+        {
+          "p": "Joel Embiid",
+          "st": "GTD",
+          "team": "PHI",
+          "note": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com"
         }
       ],
       "lineups": {
@@ -2796,7 +2832,7 @@
         },
         {
           "p": "Cameron Boozer",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MEM",
           "note": "Injury/Illness - Right Medial Ankle Sprain (2026-12-20, PHX@MEM). Prior reporting (2026-12"
         },
@@ -2849,7 +2885,7 @@
           "p": "Donte DiVincenzo",
           "st": "OUT",
           "team": "MIN",
-          "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+          "note": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's pract"
         },
         {
           "p": "Anthony Edwards",
@@ -2883,13 +2919,13 @@
         },
         {
           "p": "Nate Ament",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
-          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-20, GSW@MIL). Prior reporting (2026-12-19): A"
+          "note": "Injury/Illness - Lumbar Spine Spasm (2026-12-20, GSW@MIL). Prior reporting (2026-12-20): A"
         },
         {
           "p": "Caris LeVert",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIL",
           "note": "Injury/Illness - Left Patellar Tendinopathy (2026-12-20, GSW@MIL). Prior reporting (2026-1"
         },
@@ -3138,7 +3174,7 @@
       "injuries": [
         {
           "p": "Trevon Brazile",
-          "st": "OUT",
+          "st": "GTD",
           "team": "DEN",
           "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb spr"
         },
@@ -3150,19 +3186,19 @@
         },
         {
           "p": "Matisse Thybulle",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAL",
           "note": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of S"
         },
         {
           "p": "Luka Doncic",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAL",
           "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf cont"
         },
         {
           "p": "Adou Thiero",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAL",
           "note": "Thiero (face) is out for Saturday's game against the Nuggets. With Thiero unavailable, Jar"
         }
@@ -3225,7 +3261,7 @@
         },
         {
           "p": "Kyrie Irving",
-          "st": "OUT",
+          "st": "GTD",
           "team": "DAL",
           "note": "Irving (knee) has been ruled out for Saturday's game against the Bulls. Irving will miss a"
         },
