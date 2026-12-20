@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T18:41:48+00:00",
+  "updated": "2026-12-20T19:47:20+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 38,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 396,
+  "injuryCount": 399,
   "games": [
     {
       "ha": "WAS",
@@ -45,13 +45,13 @@
         },
         {
           "p": "Anthony Davis",
-          "st": "GTD",
+          "st": "AVA",
           "team": "WAS",
-          "note": "Injury/Illness - Mid / Upper Back Spasm (2026-12-20, WAS@BKN). Prior reporting (2026-12-19"
+          "note": "Injury/Illness - Mid / Upper Back Spasm (2026-12-20, WAS@BKN)."
         },
         {
           "p": "Tre Johnson",
-          "st": "GTD",
+          "st": "OUT",
           "team": "WAS",
           "note": "Injury/Illness - Right Knee Contusion / Bone Bruise (2026-12-20, WAS@BKN). Prior reporting"
         },
@@ -162,21 +162,21 @@
         },
         {
           "p": "Jamison Battle",
-          "st": "GTD",
+          "st": "AVA",
           "team": "TOR",
-          "note": "Injury/Illness - Low Back Tightness (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): B"
+          "note": "Injury/Illness - Low Back Tightness (2026-12-20, HOU@TOR)."
         },
         {
           "p": "Scottie Barnes",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Right Knee Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): Ba"
+          "note": "Injury/Illness - Right Knee Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-20): He"
         },
         {
           "p": "Jakob Poeltl",
-          "st": "GTD",
+          "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Right Oblique Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-19):"
+          "note": "Injury/Illness - Right Oblique Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-20):"
         },
         {
           "p": "Jaden Bradley",
@@ -186,9 +186,9 @@
         },
         {
           "p": "Jamal Shead",
-          "st": "GTD",
+          "st": "AVA",
           "team": "TOR",
-          "note": "Injury/Illness - Illness (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): Shead is que"
+          "note": "Injury/Illness - Illness (2026-12-20, HOU@TOR)."
         }
       ],
       "lineups": {
@@ -282,6 +282,12 @@
           "st": "OUT",
           "team": "MEM",
           "note": "Injury/Illness - Left Ankle Sprain (2026-12-20, PHX@MEM). Prior reporting (2026-12-19): Po"
+        },
+        {
+          "p": "Olivier-Maxence Prosper",
+          "st": "GTD",
+          "team": "MEM",
+          "note": "Injury/Illness - Head Injury (2026-12-20, PHX@MEM). Prior reporting (2026-12-20): Prosper "
         }
       ],
       "lineups": {
@@ -813,7 +819,7 @@
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "OUT",
           "team": "GSW",
           "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-20, GSW@MIL). Prior reporting ("
         },
@@ -827,7 +833,7 @@
           "p": "Gui Santos",
           "st": "GTD",
           "team": "GSW",
-          "note": "Injury/Illness - Right Pelvic Contusion (2026-12-20, GSW@MIL). Prior reporting (2026-12-19"
+          "note": "Injury/Illness - Right Pelvic Contusion (2026-12-20, GSW@MIL). Prior reporting (2026-12-20"
         },
         {
           "p": "Myles Turner",
@@ -1472,6 +1478,12 @@
           "note": "Injury/Illness - Left Ankle Sprain (2026-12-20, PHX@MEM). Prior reporting (2026-12-19): Po"
         },
         {
+          "p": "Olivier-Maxence Prosper",
+          "st": "GTD",
+          "team": "MEM",
+          "note": "Injury/Illness - Head Injury (2026-12-20, PHX@MEM). Prior reporting (2026-12-20): Prosper "
+        },
+        {
           "p": "Bennedict Mathurin",
           "st": "OUT",
           "team": "NOP",
@@ -1803,21 +1815,21 @@
         },
         {
           "p": "Jamison Battle",
-          "st": "GTD",
+          "st": "AVA",
           "team": "TOR",
-          "note": "Injury/Illness - Low Back Tightness (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): B"
+          "note": "Injury/Illness - Low Back Tightness (2026-12-20, HOU@TOR)."
         },
         {
           "p": "Scottie Barnes",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Right Knee Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): Ba"
+          "note": "Injury/Illness - Right Knee Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-20): He"
         },
         {
           "p": "Jakob Poeltl",
-          "st": "GTD",
+          "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Right Oblique Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-19):"
+          "note": "Injury/Illness - Right Oblique Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-20):"
         },
         {
           "p": "Jaden Bradley",
@@ -1827,9 +1839,9 @@
         },
         {
           "p": "Jamal Shead",
-          "st": "GTD",
+          "st": "AVA",
           "team": "TOR",
-          "note": "Injury/Illness - Illness (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): Shead is que"
+          "note": "Injury/Illness - Illness (2026-12-20, HOU@TOR)."
         },
         {
           "p": "Tristan Vukcevic",
@@ -1851,13 +1863,13 @@
         },
         {
           "p": "Anthony Davis",
-          "st": "GTD",
+          "st": "AVA",
           "team": "WAS",
-          "note": "Injury/Illness - Mid / Upper Back Spasm (2026-12-20, WAS@BKN). Prior reporting (2026-12-19"
+          "note": "Injury/Illness - Mid / Upper Back Spasm (2026-12-20, WAS@BKN)."
         },
         {
           "p": "Tre Johnson",
-          "st": "GTD",
+          "st": "OUT",
           "team": "WAS",
           "note": "Injury/Illness - Right Knee Contusion / Bone Bruise (2026-12-20, WAS@BKN). Prior reporting"
         },
@@ -2073,7 +2085,7 @@
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "OUT",
           "team": "GSW",
           "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-20, GSW@MIL). Prior reporting ("
         },
@@ -2087,7 +2099,7 @@
           "p": "Gui Santos",
           "st": "GTD",
           "team": "GSW",
-          "note": "Injury/Illness - Right Pelvic Contusion (2026-12-20, GSW@MIL). Prior reporting (2026-12-19"
+          "note": "Injury/Illness - Right Pelvic Contusion (2026-12-20, GSW@MIL). Prior reporting (2026-12-20"
         }
       ],
       "lineups": {
@@ -2340,13 +2352,13 @@
         },
         {
           "p": "Anthony Davis",
-          "st": "GTD",
+          "st": "AVA",
           "team": "WAS",
-          "note": "Injury/Illness - Mid / Upper Back Spasm (2026-12-20, WAS@BKN). Prior reporting (2026-12-19"
+          "note": "Injury/Illness - Mid / Upper Back Spasm (2026-12-20, WAS@BKN)."
         },
         {
           "p": "Tre Johnson",
-          "st": "GTD",
+          "st": "OUT",
           "team": "WAS",
           "note": "Injury/Illness - Right Knee Contusion / Bone Bruise (2026-12-20, WAS@BKN). Prior reporting"
         },
@@ -2790,21 +2802,21 @@
         },
         {
           "p": "Jamison Battle",
-          "st": "GTD",
+          "st": "AVA",
           "team": "TOR",
-          "note": "Injury/Illness - Low Back Tightness (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): B"
+          "note": "Injury/Illness - Low Back Tightness (2026-12-20, HOU@TOR)."
         },
         {
           "p": "Scottie Barnes",
           "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Right Knee Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): Ba"
+          "note": "Injury/Illness - Right Knee Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-20): He"
         },
         {
           "p": "Jakob Poeltl",
-          "st": "GTD",
+          "st": "OUT",
           "team": "TOR",
-          "note": "Injury/Illness - Right Oblique Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-19):"
+          "note": "Injury/Illness - Right Oblique Strain (2026-12-20, HOU@TOR). Prior reporting (2026-12-20):"
         },
         {
           "p": "Jaden Bradley",
@@ -2814,9 +2826,9 @@
         },
         {
           "p": "Jamal Shead",
-          "st": "GTD",
+          "st": "AVA",
           "team": "TOR",
-          "note": "Injury/Illness - Illness (2026-12-20, HOU@TOR). Prior reporting (2026-12-19): Shead is que"
+          "note": "Injury/Illness - Illness (2026-12-20, HOU@TOR)."
         },
         {
           "p": "Richie Saunders",
@@ -2853,6 +2865,12 @@
           "st": "OUT",
           "team": "MEM",
           "note": "Injury/Illness - Left Ankle Sprain (2026-12-20, PHX@MEM). Prior reporting (2026-12-19): Po"
+        },
+        {
+          "p": "Olivier-Maxence Prosper",
+          "st": "GTD",
+          "team": "MEM",
+          "note": "Injury/Illness - Head Injury (2026-12-20, PHX@MEM). Prior reporting (2026-12-20): Prosper "
         }
       ],
       "lineups": {
@@ -3348,7 +3366,7 @@
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "OUT",
           "team": "GSW",
           "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-20, GSW@MIL). Prior reporting ("
         },
@@ -3362,7 +3380,7 @@
           "p": "Gui Santos",
           "st": "GTD",
           "team": "GSW",
-          "note": "Injury/Illness - Right Pelvic Contusion (2026-12-20, GSW@MIL). Prior reporting (2026-12-19"
+          "note": "Injury/Illness - Right Pelvic Contusion (2026-12-20, GSW@MIL). Prior reporting (2026-12-20"
         },
         {
           "p": "Bradley Beal",
