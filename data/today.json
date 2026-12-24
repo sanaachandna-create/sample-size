@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T15:22:31+00:00",
+  "updated": "2026-12-24T20:46:25+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 25,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 181,
+  "injuryCount": 183,
   "games": [
     {
       "ha": "SAS",
@@ -101,10 +101,16 @@
       "clock": "",
       "injuries": [
         {
+          "p": "Andrew Wiggins",
+          "st": "AVA",
+          "team": "MIA",
+          "note": "Injury/Illness - Low Back Spasms (2026-12-25, MIA@BOS)."
+        },
+        {
           "p": "Amari Williams",
           "st": "OUT",
           "team": "BOS",
-          "note": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extractio"
+          "note": "Injury/Illness - Wisdom Teeth Extraction (2026-12-25, MIA@BOS). Prior reporting (2026-12-2"
         }
       ],
       "lineups": {
@@ -147,7 +153,7 @@
         },
         {
           "p": "LeBron James",
-          "st": "OUT",
+          "st": "GTD",
           "team": "PHI",
           "note": "James (back) won't play in Wednesday's game against the Rockets. James has appeared in six"
         },
@@ -227,16 +233,10 @@
           "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will "
         },
         {
-          "p": "Donte DiVincenzo",
-          "st": "OUT",
-          "team": "MIN",
-          "note": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's pract"
-        },
-        {
           "p": "Anthony Edwards",
           "st": "OUT",
           "team": "MIN",
-          "note": "Edwards (knee) has been ruled out for Monday's game against the Suns. Edwards underwent ar"
+          "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
         },
         {
           "p": "Joan Beringer",
@@ -246,7 +246,7 @@
         },
         {
           "p": "Terrence Shannon Jr.",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
           "note": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to th"
         }
@@ -930,6 +930,12 @@
           "st": "OUT",
           "team": "LAC",
           "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly o"
+        },
+        {
+          "p": "Darius Garland",
+          "st": "GTD",
+          "team": "LAC",
+          "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warrio"
         }
       ],
       "lineups": {
@@ -1119,6 +1125,12 @@
           "st": "GTD",
           "team": "CHA",
           "note": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll"
+        },
+        {
+          "p": "Andrew Wiggins",
+          "st": "AVA",
+          "team": "MIA",
+          "note": "Injury/Illness - Low Back Spasms (2026-12-25, MIA@BOS)."
         }
       ],
       "lineups": {
@@ -1574,16 +1586,10 @@
       "clock": "",
       "injuries": [
         {
-          "p": "Donte DiVincenzo",
-          "st": "OUT",
-          "team": "MIN",
-          "note": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's pract"
-        },
-        {
           "p": "Anthony Edwards",
           "st": "OUT",
           "team": "MIN",
-          "note": "Edwards (knee) has been ruled out for Monday's game against the Suns. Edwards underwent ar"
+          "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
         },
         {
           "p": "Joan Beringer",
@@ -1593,7 +1599,7 @@
         },
         {
           "p": "Terrence Shannon Jr.",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
           "note": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to th"
         },
@@ -1662,7 +1668,7 @@
         },
         {
           "p": "LeBron James",
-          "st": "OUT",
+          "st": "GTD",
           "team": "PHI",
           "note": "James (back) won't play in Wednesday's game against the Rockets. James has appeared in six"
         },
@@ -1689,6 +1695,12 @@
           "st": "OUT",
           "team": "LAC",
           "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly o"
+        },
+        {
+          "p": "Darius Garland",
+          "st": "GTD",
+          "team": "LAC",
+          "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warrio"
         }
       ],
       "lineups": {
