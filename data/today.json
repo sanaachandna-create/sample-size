@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T15:26:16+00:00",
+  "updated": "2026-12-25T20:45:08+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 29,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 229,
+  "injuryCount": 232,
   "games": [
     {
       "ha": "SAS",
@@ -19,53 +19,53 @@
       "tip": 1798218000000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 91,
+      "ascore": 93,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Jayden Quaintance",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-25, SAS@NYK). Prior reporting (2026-12-14): Q"
+          "note": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman"
         },
         {
           "p": "Keldon Johnson",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-10"
+          "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of "
         },
         {
           "p": "De'Aaron Fox",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-14"
+          "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of E"
         },
         {
-          "p": "Jordan Clarkson",
-          "st": "AVA",
-          "team": "NYK",
-          "note": "Injury/Illness - Right Plantar Fasciitis (2026-12-25, SAS@NYK)."
+          "p": "Maliq Brown",
+          "st": "GTD",
+          "team": "SAS",
+          "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes o"
         },
         {
           "p": "Miles McBride",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-25, SAS@NYK). Prior reporting (2026-12-24"
+          "note": "McBride (groin) won't play in Friday's game against the Spurs. McBride will miss his seven"
         },
         {
           "p": "Mohamed Diawara",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-18): Dia"
+          "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News r"
         },
         {
           "p": "Landry Shamet",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Right Calf Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-24): Sh"
+          "note": "Shamet (calf) won't play Friday against the Spurs. Shamet will miss his fourth consecutive"
         }
       ],
       "lineups": {
@@ -88,11 +88,11 @@
       "tip": 1798227000000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 55,
+      "ascore": 40,
+      "period": 2,
+      "clock": "Q2 1:42",
       "injuries": [
         {
           "p": "Andrew Wiggins",
@@ -153,9 +153,9 @@
         },
         {
           "p": "Adem Bona",
-          "st": "GTD",
+          "st": "AVA",
           "team": "PHI",
-          "note": "Injury/Illness - Right Hamstring Tightness / Soreness (2026-12-25, PHI@LAL). Prior reporti"
+          "note": "Injury/Illness - Right Hamstring Tightness / Soreness (2026-12-25, PHI@LAL)."
         },
         {
           "p": "Luka Doncic",
@@ -270,7 +270,7 @@
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIN",
           "note": "Injury/Illness - Right Foot / Heel Injury Management (2026-12-25, OKC@MIN). Prior reportin"
         }
@@ -318,6 +318,12 @@
           "st": "OUT",
           "team": "DEN",
           "note": "Injury/Illness - Left Thumb Sprain (2026-12-25, DEN@GSW). Prior reporting (2026-12-25): Jo"
+        },
+        {
+          "p": "Rui Hachimura",
+          "st": "OUT",
+          "team": "DEN",
+          "note": "Injury/Illness - Illness (2026-12-25, DEN@GSW). Prior reporting (2026-12-25): Hachimura am"
         },
         {
           "p": "Kristaps Porzingis",
@@ -402,7 +408,7 @@
         },
         {
           "p": "Ja Morant",
-          "st": "OUT",
+          "st": "GTD",
           "team": "POR",
           "note": "Morant (nose) is out for Wednesday's game against the Celtics. After leaving early Monday "
         },
@@ -426,7 +432,7 @@
         },
         {
           "p": "Anthony Davis",
-          "st": "OUT",
+          "st": "GTD",
           "team": "WAS",
           "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland. Davis will sit out"
         }
@@ -465,7 +471,7 @@
         },
         {
           "p": "Moussa Diabate",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHA",
           "note": "Diabate (concussion) is out for Wednesday's game against the Magic. Diabate needs to miss "
         },
@@ -564,7 +570,7 @@
         },
         {
           "p": "Braden Smith",
-          "st": "OUT",
+          "st": "GTD",
           "team": "IND",
           "note": "Smith (illness) is listed as questionable for Wednesday's game against the Suns. Smith is "
         },
@@ -621,7 +627,7 @@
         },
         {
           "p": "Zion Williamson",
-          "st": "OUT",
+          "st": "GTD",
           "team": "NOP",
           "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, accor"
         },
@@ -684,7 +690,7 @@
         },
         {
           "p": "Jamison Battle",
-          "st": "OUT",
+          "st": "GTD",
           "team": "TOR",
           "note": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' officia"
         },
@@ -726,7 +732,7 @@
         },
         {
           "p": "Jase Richardson",
-          "st": "OUT",
+          "st": "GTD",
           "team": "ORL",
           "note": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte. Richard"
         }
@@ -789,13 +795,13 @@
         },
         {
           "p": "Noa Essengue",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHI",
           "note": "Essengue (hip) has been ruled out for Wednesday's game at Miami. Essengue will miss his th"
         },
         {
           "p": "Patrick Williams",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHI",
           "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami. Williams was a late"
         }
@@ -882,13 +888,13 @@
         },
         {
           "p": "Tobi Lawal",
-          "st": "OUT",
+          "st": "GTD",
           "team": "DAL",
           "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings. Lawal will miss a"
         },
         {
           "p": "Naji Marshall",
-          "st": "OUT",
+          "st": "GTD",
           "team": "DAL",
           "note": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings. Marshall wi"
         }
@@ -969,13 +975,13 @@
         },
         {
           "p": "Isaiah Jackson",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAC",
           "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer"
         },
         {
           "p": "Keaton Wagler",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAC",
           "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly o"
         },
@@ -1101,7 +1107,7 @@
         },
         {
           "p": "Anthony Davis",
-          "st": "OUT",
+          "st": "GTD",
           "team": "WAS",
           "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland. Davis will sit out"
         },
@@ -1152,7 +1158,7 @@
         },
         {
           "p": "Moussa Diabate",
-          "st": "OUT",
+          "st": "GTD",
           "team": "CHA",
           "note": "Diabate (concussion) is out for Wednesday's game against the Magic. Diabate needs to miss "
         },
@@ -1208,28 +1214,22 @@
           "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, M"
         },
         {
-          "p": "Jordan Clarkson",
-          "st": "AVA",
-          "team": "NYK",
-          "note": "Injury/Illness - Right Plantar Fasciitis (2026-12-25, SAS@NYK)."
-        },
-        {
           "p": "Miles McBride",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-25, SAS@NYK). Prior reporting (2026-12-24"
+          "note": "McBride (groin) won't play in Friday's game against the Spurs. McBride will miss his seven"
         },
         {
           "p": "Mohamed Diawara",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Left Calf Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-18): Dia"
+          "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News r"
         },
         {
           "p": "Landry Shamet",
           "st": "OUT",
           "team": "NYK",
-          "note": "Injury/Illness - Right Calf Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-24): Sh"
+          "note": "Shamet (calf) won't play Friday against the Spurs. Shamet will miss his fourth consecutive"
         }
       ],
       "lineups": {
@@ -1326,7 +1326,7 @@
         },
         {
           "p": "Jase Richardson",
-          "st": "OUT",
+          "st": "GTD",
           "team": "ORL",
           "note": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte. Richard"
         }
@@ -1434,7 +1434,7 @@
         },
         {
           "p": "Ja Morant",
-          "st": "OUT",
+          "st": "GTD",
           "team": "POR",
           "note": "Morant (nose) is out for Wednesday's game against the Celtics. After leaving early Monday "
         },
@@ -1523,19 +1523,25 @@
           "p": "Jayden Quaintance",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-25, SAS@NYK). Prior reporting (2026-12-14): Q"
+          "note": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman"
         },
         {
           "p": "Keldon Johnson",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-10"
+          "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of "
         },
         {
           "p": "De'Aaron Fox",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-25, SAS@NYK). Prior reporting (2026-12-14"
+          "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of E"
+        },
+        {
+          "p": "Maliq Brown",
+          "st": "GTD",
+          "team": "SAS",
+          "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes o"
         }
       ],
       "lineups": {
@@ -1584,7 +1590,7 @@
         },
         {
           "p": "Braden Smith",
-          "st": "OUT",
+          "st": "GTD",
           "team": "IND",
           "note": "Smith (illness) is listed as questionable for Wednesday's game against the Suns. Smith is "
         },
@@ -1605,6 +1611,12 @@
           "st": "OUT",
           "team": "DEN",
           "note": "Injury/Illness - Left Thumb Sprain (2026-12-25, DEN@GSW). Prior reporting (2026-12-25): Jo"
+        },
+        {
+          "p": "Rui Hachimura",
+          "st": "OUT",
+          "team": "DEN",
+          "note": "Injury/Illness - Illness (2026-12-25, DEN@GSW). Prior reporting (2026-12-25): Hachimura am"
         }
       ],
       "lineups": {
@@ -1665,7 +1677,7 @@
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIN",
           "note": "Injury/Illness - Right Foot / Heel Injury Management (2026-12-25, OKC@MIN). Prior reportin"
         },
@@ -1752,9 +1764,9 @@
         },
         {
           "p": "Adem Bona",
-          "st": "GTD",
+          "st": "AVA",
           "team": "PHI",
-          "note": "Injury/Illness - Right Hamstring Tightness / Soreness (2026-12-25, PHI@LAL). Prior reporti"
+          "note": "Injury/Illness - Right Hamstring Tightness / Soreness (2026-12-25, PHI@LAL)."
         },
         {
           "p": "Bradley Beal",
@@ -1770,13 +1782,13 @@
         },
         {
           "p": "Isaiah Jackson",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAC",
           "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer"
         },
         {
           "p": "Keaton Wagler",
-          "st": "OUT",
+          "st": "GTD",
           "team": "LAC",
           "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly o"
         },
@@ -1908,7 +1920,7 @@
         },
         {
           "p": "Zion Williamson",
-          "st": "OUT",
+          "st": "GTD",
           "team": "NOP",
           "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, accor"
         },
@@ -1938,7 +1950,7 @@
         },
         {
           "p": "Jamison Battle",
-          "st": "OUT",
+          "st": "GTD",
           "team": "TOR",
           "note": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' officia"
         }
@@ -2133,7 +2145,7 @@
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "GTD",
+          "st": "OUT",
           "team": "MIN",
           "note": "Injury/Illness - Right Foot / Heel Injury Management (2026-12-25, OKC@MIN). Prior reportin"
         },
@@ -2154,6 +2166,12 @@
           "st": "OUT",
           "team": "DEN",
           "note": "Injury/Illness - Left Thumb Sprain (2026-12-25, DEN@GSW). Prior reporting (2026-12-25): Jo"
+        },
+        {
+          "p": "Rui Hachimura",
+          "st": "OUT",
+          "team": "DEN",
+          "note": "Injury/Illness - Illness (2026-12-25, DEN@GSW). Prior reporting (2026-12-25): Hachimura am"
         }
       ],
       "lineups": {
