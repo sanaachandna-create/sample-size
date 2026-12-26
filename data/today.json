@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T01:06:12+00:00",
+  "updated": "2026-12-26T04:20:29+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 29,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 253,
+  "injuryCount": 251,
   "games": [
     {
       "ha": "SAS",
@@ -166,83 +166,83 @@
       "tip": 1798246800000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 107,
+      "ascore": 114,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Cason Wallace",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Left Shoulder Surgery (2026-12-25, OKC@MIN). Prior reporting (2026-10-31)"
+          "note": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be "
         },
         {
           "p": "Jalen Williams",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Left Ankle Surgery (2026-12-25, OKC@MIN). Prior reporting (2026-11-23): W"
+          "note": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the"
         },
         {
           "p": "Chet Holmgren",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Right Knee/ Injury Recovery (2026-12-25, OKC@MIN). Prior reporting (2026-"
+          "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear a"
         },
         {
           "p": "Thomas Sorber",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-25, OKC@MIN). Prior reporting (2026-11-18): S"
+          "note": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the pat"
         },
         {
           "p": "Jaylin Williams",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Illness (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): Williams (il"
+          "note": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza"
         },
         {
           "p": "Ajay Mitchell",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Left Knee/ Torn ACL- MCL (2026-12-25, OKC@MIN). Prior reporting (2026-12-"
+          "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will "
         },
         {
           "p": "Anthony Edwards",
           "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Right Knee Arthroscopy (2026-12-25, OKC@MIN). Prior reporting (2026-12-24"
+          "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
         },
         {
           "p": "Joan Beringer",
           "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Left Knee Sprain (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): Ber"
+          "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City. Beringer will "
         },
         {
           "p": "Terrence Shannon Jr.",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Left Wrist Contusion (2026-12-25, OKC@MIN). Prior reporting (2026-12-24):"
-        },
-        {
-          "p": "Donte DiVincenzo",
-          "st": "AVA",
-          "team": "MIN",
-          "note": "Injury/Illness - Right Achilles Tendon Repair / Surgery (2026-12-25, OKC@MIN)."
+          "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City. Shannon will m"
         },
         {
           "p": "Nah'Shon Hyland",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): H"
+          "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder. It's uncertain i"
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Right Foot / Heel Injury Management (2026-12-25, OKC@MIN). Prior reportin"
+          "note": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder. Kuminga will"
+        },
+        {
+          "p": "Jaylen Clark",
+          "st": "GTD",
+          "team": "MIN",
+          "note": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three"
         }
       ],
       "lineups": {
@@ -265,11 +265,11 @@
       "tip": 1798255800000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 35,
+      "ascore": 31,
+      "period": 2,
+      "clock": "Q2 8:42",
       "injuries": [
         {
           "p": "Trevon Brazile",
@@ -321,15 +321,15 @@
         },
         {
           "p": "Stephen Curry",
-          "st": "GTD",
+          "st": "AVA",
           "team": "GSW",
-          "note": "Injury/Illness - Right Elbow Injury Management (2026-12-25, DEN@GSW). Prior reporting (202"
+          "note": "Injury/Illness - Right Elbow Injury Management (2026-12-25, DEN@GSW)."
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "AVA",
           "team": "GSW",
-          "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-25, DEN@GSW). Prior reporting ("
+          "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-25, DEN@GSW)."
         }
       ],
       "lineups": {
@@ -1025,37 +1025,31 @@
           "p": "Quinten Post",
           "st": "OUT",
           "team": "MEM",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-22): Po"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Po"
         },
         {
           "p": "Bradley Beal",
           "st": "OUT",
           "team": "LAC",
-          "note": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo"
+          "note": "Injury/Illness - Right Knee Injury Management (2026-12-26, MEM@LAC). Prior reporting (2026"
         },
         {
           "p": "Jordan Miller",
           "st": "OUT",
           "team": "LAC",
-          "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evalu"
+          "note": "Injury/Illness - Left Rotator Cuff Surgery (2026-12-26, MEM@LAC). Prior reporting (2026-08"
         },
         {
           "p": "Isaiah Jackson",
-          "st": "GTD",
+          "st": "OUT",
           "team": "LAC",
-          "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer"
-        },
-        {
-          "p": "Keaton Wagler",
-          "st": "GTD",
-          "team": "LAC",
-          "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly o"
+          "note": "Injury/Illness - Illness (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Jackson (ill"
         },
         {
           "p": "Darius Garland",
-          "st": "GTD",
+          "st": "OUT",
           "team": "LAC",
-          "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warrio"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Ga"
         }
       ],
       "lineups": {
@@ -1088,37 +1082,37 @@
           "p": "Cason Wallace",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Left Shoulder Surgery (2026-12-25, OKC@MIN). Prior reporting (2026-10-31)"
+          "note": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be "
         },
         {
           "p": "Jalen Williams",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Left Ankle Surgery (2026-12-25, OKC@MIN). Prior reporting (2026-11-23): W"
+          "note": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the"
         },
         {
           "p": "Chet Holmgren",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Right Knee/ Injury Recovery (2026-12-25, OKC@MIN). Prior reporting (2026-"
+          "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear a"
         },
         {
           "p": "Thomas Sorber",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-25, OKC@MIN). Prior reporting (2026-11-18): S"
+          "note": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the pat"
         },
         {
           "p": "Jaylin Williams",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Illness (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): Williams (il"
+          "note": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza"
         },
         {
           "p": "Ajay Mitchell",
           "st": "OUT",
           "team": "OKC",
-          "note": "Injury/Illness - Left Knee/ Torn ACL- MCL (2026-12-25, OKC@MIN). Prior reporting (2026-12-"
+          "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will "
         },
         {
           "p": "Jabari Smith Jr.",
@@ -1781,37 +1775,37 @@
           "p": "Anthony Edwards",
           "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Right Knee Arthroscopy (2026-12-25, OKC@MIN). Prior reporting (2026-12-24"
+          "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
         },
         {
           "p": "Joan Beringer",
           "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Left Knee Sprain (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): Ber"
+          "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City. Beringer will "
         },
         {
           "p": "Terrence Shannon Jr.",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Left Wrist Contusion (2026-12-25, OKC@MIN). Prior reporting (2026-12-24):"
-        },
-        {
-          "p": "Donte DiVincenzo",
-          "st": "AVA",
-          "team": "MIN",
-          "note": "Injury/Illness - Right Achilles Tendon Repair / Surgery (2026-12-25, OKC@MIN)."
+          "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City. Shannon will m"
         },
         {
           "p": "Nah'Shon Hyland",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): H"
+          "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder. It's uncertain i"
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Right Foot / Heel Injury Management (2026-12-25, OKC@MIN). Prior reportin"
+          "note": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder. Kuminga will"
+        },
+        {
+          "p": "Jaylen Clark",
+          "st": "GTD",
+          "team": "MIN",
+          "note": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three"
         },
         {
           "p": "Kristaps Porzingis",
@@ -1839,15 +1833,15 @@
         },
         {
           "p": "Stephen Curry",
-          "st": "GTD",
+          "st": "AVA",
           "team": "GSW",
-          "note": "Injury/Illness - Right Elbow Injury Management (2026-12-25, DEN@GSW). Prior reporting (202"
+          "note": "Injury/Illness - Right Elbow Injury Management (2026-12-25, DEN@GSW)."
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "AVA",
           "team": "GSW",
-          "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-25, DEN@GSW). Prior reporting ("
+          "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-25, DEN@GSW)."
         }
       ],
       "lineups": {
@@ -1892,31 +1886,25 @@
           "p": "Bradley Beal",
           "st": "OUT",
           "team": "LAC",
-          "note": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo"
+          "note": "Injury/Illness - Right Knee Injury Management (2026-12-26, MEM@LAC). Prior reporting (2026"
         },
         {
           "p": "Jordan Miller",
           "st": "OUT",
           "team": "LAC",
-          "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evalu"
+          "note": "Injury/Illness - Left Rotator Cuff Surgery (2026-12-26, MEM@LAC). Prior reporting (2026-08"
         },
         {
           "p": "Isaiah Jackson",
-          "st": "GTD",
+          "st": "OUT",
           "team": "LAC",
-          "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer"
-        },
-        {
-          "p": "Keaton Wagler",
-          "st": "GTD",
-          "team": "LAC",
-          "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly o"
+          "note": "Injury/Illness - Illness (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Jackson (ill"
         },
         {
           "p": "Darius Garland",
-          "st": "GTD",
+          "st": "OUT",
           "team": "LAC",
-          "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warrio"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Ga"
         }
       ],
       "lineups": {
@@ -1973,7 +1961,7 @@
           "p": "Quinten Post",
           "st": "OUT",
           "team": "MEM",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-22): Po"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Po"
         },
         {
           "p": "Luka Doncic",
@@ -2178,15 +2166,15 @@
         },
         {
           "p": "Stephen Curry",
-          "st": "GTD",
+          "st": "AVA",
           "team": "GSW",
-          "note": "Injury/Illness - Right Elbow Injury Management (2026-12-25, DEN@GSW). Prior reporting (202"
+          "note": "Injury/Illness - Right Elbow Injury Management (2026-12-25, DEN@GSW)."
         },
         {
           "p": "Draymond Green",
-          "st": "GTD",
+          "st": "AVA",
           "team": "GSW",
-          "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-25, DEN@GSW). Prior reporting ("
+          "note": "Injury/Illness - Left Abdominal Injury Management (2026-12-25, DEN@GSW)."
         },
         {
           "p": "Mark Williams",
@@ -2243,37 +2231,37 @@
           "p": "Anthony Edwards",
           "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Right Knee Arthroscopy (2026-12-25, OKC@MIN). Prior reporting (2026-12-24"
+          "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
         },
         {
           "p": "Joan Beringer",
           "st": "OUT",
           "team": "MIN",
-          "note": "Injury/Illness - Left Knee Sprain (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): Ber"
+          "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City. Beringer will "
         },
         {
           "p": "Terrence Shannon Jr.",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Left Wrist Contusion (2026-12-25, OKC@MIN). Prior reporting (2026-12-24):"
-        },
-        {
-          "p": "Donte DiVincenzo",
-          "st": "AVA",
-          "team": "MIN",
-          "note": "Injury/Illness - Right Achilles Tendon Repair / Surgery (2026-12-25, OKC@MIN)."
+          "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City. Shannon will m"
         },
         {
           "p": "Nah'Shon Hyland",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Right Ankle Sprain (2026-12-25, OKC@MIN). Prior reporting (2026-12-24): H"
+          "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder. It's uncertain i"
         },
         {
           "p": "Jonathan Kuminga",
-          "st": "OUT",
+          "st": "GTD",
           "team": "MIN",
-          "note": "Injury/Illness - Right Foot / Heel Injury Management (2026-12-25, OKC@MIN). Prior reportin"
+          "note": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder. Kuminga will"
+        },
+        {
+          "p": "Jaylen Clark",
+          "st": "GTD",
+          "team": "MIN",
+          "note": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three"
         },
         {
           "p": "Trevon Brazile",
