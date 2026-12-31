@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T15:56:33+00:00",
+  "updated": "2026-12-31T21:42:53+00:00",
   "source": "BALLDONTLIE",
   "mode": "today+3",
   "count": 33,
   "error": null,
   "injuriesError": null,
-  "injuryCount": 302,
+  "injuryCount": 329,
   "games": [
     {
       "ha": "SAS",
@@ -19,59 +19,53 @@
       "tip": 1798740000000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "post",
+      "hscore": 93,
+      "ascore": 115,
+      "period": 4,
+      "clock": "Final",
       "injuries": [
         {
           "p": "Jayden Quaintance",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-31, SAS@CHA). Prior reporting (2026-12-30): Q"
+          "note": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets. Qu"
         },
         {
           "p": "Keldon Johnson",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-30"
+          "note": "Johnson (hamstring) won't play Thursday against the Hornets. Thursday will mark Johnson's "
         },
         {
           "p": "De'Aaron Fox",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-14"
+          "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of E"
+        },
+        {
+          "p": "Maliq Brown",
+          "st": "GTD",
+          "team": "SAS",
+          "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes o"
         },
         {
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-29)"
+          "note": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual "
         },
         {
           "p": "Coby White",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Groin Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-29): Wh"
-        },
-        {
-          "p": "Michael Ajayi",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-31, SAS@CHA)."
-        },
-        {
-          "p": "PJ Hall",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-31, SAS@CHA)."
+          "note": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte"
         },
         {
           "p": "Grant Williams",
           "st": "OUT",
           "team": "CHA",
-          "note": "Personal Reasons (2026-12-31, SAS@CHA). Prior reporting (2026-12-31): Williams (personal) "
+          "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs. Williams wil"
         }
       ],
       "lineups": {
@@ -94,11 +88,11 @@
       "tip": 1798747200000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 87,
+      "ascore": 75,
+      "period": 3,
+      "clock": "Q3 1:31",
       "injuries": [
         {
           "p": "Myles Turner",
@@ -162,21 +156,27 @@
         },
         {
           "p": "Rafael Castro",
-          "st": "GTD",
+          "st": "AVA",
           "team": "ATL",
           "note": "G League - Two-Way (2026-12-31, MIL@ATL)."
         },
         {
           "p": "RayJ Dennis",
-          "st": "GTD",
+          "st": "AVA",
           "team": "ATL",
           "note": "G League - Two-Way (2026-12-31, MIL@ATL)."
         },
         {
           "p": "Jalen Wilson",
-          "st": "GTD",
+          "st": "AVA",
           "team": "ATL",
           "note": "G League - Two-Way (2026-12-31, MIL@ATL)."
+        },
+        {
+          "p": "Jock Landale",
+          "st": "OUT",
+          "team": "ATL",
+          "note": "Injury/Illness - Left Knee Inflammation (2026-12-31, MIL@ATL). Prior reporting (2026-12-31"
         }
       ],
       "lineups": {
@@ -199,11 +199,11 @@
       "tip": 1798747200000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 89,
+      "ascore": 74,
+      "period": 3,
+      "clock": "Q3 3:12",
       "injuries": [
         {
           "p": "Bradley Beal",
@@ -219,9 +219,9 @@
         },
         {
           "p": "Darius Garland",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAC",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-31, LAC@CLE). Prior reporting (2026-12-30): Ga"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-31, LAC@CLE)."
         },
         {
           "p": "Nick Martinelli",
@@ -231,15 +231,15 @@
         },
         {
           "p": "Baba Miller",
-          "st": "GTD",
+          "st": "OUT",
           "team": "LAC",
           "note": "Injury/Illness - Right Foot Injury Management (2026-12-31, LAC@CLE). Prior reporting (2026"
         },
         {
           "p": "Keaton Wagler",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAC",
-          "note": "Injury/Illness - Left Shoulder Soreness (2026-12-31, LAC@CLE). Prior reporting (2026-12-30"
+          "note": "Injury/Illness - Left Shoulder Soreness (2026-12-31, LAC@CLE)."
         },
         {
           "p": "Nae'Qwan Tomlin",
@@ -292,11 +292,11 @@
       "tip": 1798747200000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 67,
+      "ascore": 88,
+      "period": 3,
+      "clock": "Q3 2:44",
       "injuries": [
         {
           "p": "Jonathan Isaac",
@@ -354,9 +354,9 @@
         },
         {
           "p": "T.J. McConnell",
-          "st": "GTD",
+          "st": "AVA",
           "team": "IND",
-          "note": "Injury/Illness - Left Hamstring Injury Management (2026-12-31, ORL@IND). Prior reporting ("
+          "note": "Injury/Illness - Left Hamstring Injury Management (2026-12-31, ORL@IND)."
         }
       ],
       "lineups": {
@@ -379,11 +379,11 @@
       "tip": 1798750800000,
       "channel": "League Pass",
       "national": false,
-      "status": "pre",
-      "hscore": 0,
-      "ascore": 0,
-      "period": 0,
-      "clock": "",
+      "status": "in",
+      "hscore": 25,
+      "ascore": 34,
+      "period": 2,
+      "clock": "Q2 10:44",
       "injuries": [
         {
           "p": "Trevon Brazile",
@@ -504,9 +504,9 @@
         },
         {
           "p": "Keegan Murray",
-          "st": "GTD",
+          "st": "AVA",
           "team": "SAC",
-          "note": "Injury/Illness - Left Ankle Injury Management (2026-12-31, BKN@SAC). Prior reporting (2026"
+          "note": "Injury/Illness - Left Ankle Injury Management (2026-12-31, BKN@SAC)."
         },
         {
           "p": "Leaky Black",
@@ -522,19 +522,19 @@
         },
         {
           "p": "De'Andre Hunter",
-          "st": "GTD",
+          "st": "OUT",
           "team": "SAC",
           "note": "Injury/Illness - Right Hip Soreness / Tightness (2026-12-31, BKN@SAC). Prior reporting (20"
         },
         {
           "p": "Jonathan Mogbo",
-          "st": "OUT",
+          "st": "AVA",
           "team": "SAC",
           "note": "G League - Two-Way (2026-12-31, BKN@SAC)."
         },
         {
           "p": "Sean Pedulla",
-          "st": "OUT",
+          "st": "AVA",
           "team": "SAC",
           "note": "G League - Two-Way (2026-12-31, BKN@SAC)."
         }
@@ -567,9 +567,9 @@
       "injuries": [
         {
           "p": "Cameron Carr",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAL",
-          "note": "Injury/Illness - Right Hip Contusion (2026-12-31, LAL@NOP). Prior reporting (2026-12-30): "
+          "note": "Injury/Illness - Right Hip Contusion (2026-12-31, LAL@NOP)."
         },
         {
           "p": "Quentin Grimes",
@@ -584,16 +584,58 @@
           "note": "Injury/Illness - Face Mask (2026-12-31, LAL@NOP)."
         },
         {
+          "p": "Walker Kessler",
+          "st": "GTD",
+          "team": "LAL",
+          "note": "Injury/Illness - Illness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Kessler (ill"
+        },
+        {
           "p": "Saddiq Bey",
           "st": "GTD",
           "team": "NOP",
-          "note": "Bey (illness) has been ruled out for Wednesday's game against Detroit. Bey will miss his f"
+          "note": "Injury/Illness - Illness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Bey (illness"
         },
         {
           "p": "Michael Porter Jr.",
           "st": "GTD",
           "team": "NOP",
-          "note": "Porter (illness) has been ruled out for Wednesday's game against the Pistons. Porter will "
+          "note": "Injury/Illness - Illness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Porter (illn"
+        },
+        {
+          "p": "Malik Dia",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "G League - Two-Way (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "AJ Johnson",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "G League - On Assignment (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "Herbert Jones",
+          "st": "GTD",
+          "team": "NOP",
+          "note": "Injury/Illness - Right Ankle Soreness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31):"
+        },
+        {
+          "p": "Jaron Pierre Jr.",
+          "st": "GTD",
+          "team": "NOP",
+          "note": "G League - Two-Way (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "Julian Reese",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "G League - Two-Way (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "Zion Williamson",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "Injury/Illness - Lower Back Pain (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Will"
         }
       ],
       "lineups": {
@@ -633,6 +675,12 @@
           "st": "OUT",
           "team": "MIA",
           "note": "G League - Two-Way (2026-12-31, MIA@OKC)."
+        },
+        {
+          "p": "Tim Hardaway Jr.",
+          "st": "GTD",
+          "team": "MIA",
+          "note": "Injury/Illness - Head illness (2026-12-31, MIA@OKC). Prior reporting (2026-12-31): Hardawa"
         },
         {
           "p": "Cason Wallace",
@@ -695,37 +743,49 @@
           "p": "Miles McBride",
           "st": "OUT",
           "team": "NYK",
-          "note": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game r"
+          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-31, NYK@PHX). Prior reporting (2026-12-31"
         },
         {
           "p": "Mohamed Diawara",
           "st": "OUT",
           "team": "NYK",
-          "note": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz. Diawara is set to"
+          "note": "Injury/Illness - Left Calf Strain (2026-12-31, NYK@PHX). Prior reporting (2026-12-30): Dia"
         },
         {
-          "p": "Tyler Nickel",
+          "p": "OG Anunoby",
+          "st": "OUT",
+          "team": "NYK",
+          "note": "Injury/Illness - Left Toe Sprain (2026-12-31, NYK@PHX). Prior reporting (2026-12-31): Anun"
+        },
+        {
+          "p": "Jalen Brunson",
           "st": "GTD",
           "team": "NYK",
-          "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 mi"
+          "note": "Injury/Illness - Right Cervical Compression (2026-12-31, NYK@PHX). Prior reporting (2026-1"
+        },
+        {
+          "p": "Landry Shamet",
+          "st": "OUT",
+          "team": "NYK",
+          "note": "Injury/Illness - Right Calf Injury Recovery (2026-12-31, NYK@PHX). Prior reporting (2026-1"
         },
         {
           "p": "Mark Williams",
           "st": "OUT",
           "team": "PHX",
-          "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will "
+          "note": "Injury/Illness - Left Shoulder Surgery (2026-12-31, NYK@PHX). Prior reporting (2026-09-11)"
         },
         {
           "p": "Koa Peat",
           "st": "OUT",
           "team": "PHX",
-          "note": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers. Peat has"
+          "note": "Injury/Illness - Left Ankle Boney Edema (2026-12-31, NYK@PHX). Prior reporting (2026-12-30"
         },
         {
           "p": "Dillon Brooks",
           "st": "OUT",
           "team": "PHX",
-          "note": "Brooks (knee) is out for Wednesday's game against the 76ers. The Suns have not provided an"
+          "note": "Injury/Illness - Left Knee Tendon Strain (2026-12-31, NYK@PHX). Prior reporting (2026-12-3"
         }
       ],
       "lineups": {
@@ -758,19 +818,25 @@
           "p": "Jayden Quaintance",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-31, SAS@CHA). Prior reporting (2026-12-30): Q"
+          "note": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets. Qu"
         },
         {
           "p": "Keldon Johnson",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-30"
+          "note": "Johnson (hamstring) won't play Thursday against the Hornets. Thursday will mark Johnson's "
         },
         {
           "p": "De'Aaron Fox",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-14"
+          "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of E"
+        },
+        {
+          "p": "Maliq Brown",
+          "st": "GTD",
+          "team": "SAS",
+          "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes o"
         },
         {
           "p": "Tristan Vukcevic",
@@ -807,12 +873,6 @@
           "st": "OUT",
           "team": "WAS",
           "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to t"
-        },
-        {
-          "p": "Felix Okpara",
-          "st": "GTD",
-          "team": "WAS",
-          "note": "Okpara (illness) is available for Friday's game against Toronto. Okpara will shed his ques"
         },
         {
           "p": "Kristaps Porzingis",
@@ -893,25 +953,31 @@
           "p": "Taurean Prince",
           "st": "OUT",
           "team": "DET",
-          "note": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers. Prince hasn'"
+          "note": "Injury/Illness - Right Knee Arthroscopy (2027-01-01, ORL@DET). Prior reporting (2026-12-27"
         },
         {
           "p": "Cade Cunningham",
           "st": "OUT",
           "team": "DET",
-          "note": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be u"
+          "note": "Injury/Illness - Right Knee Tendinopathy (2027-01-01, ORL@DET). Prior reporting (2026-12-2"
         },
         {
           "p": "John Collins",
           "st": "OUT",
           "team": "DET",
-          "note": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more "
+          "note": "Injury/Illness - Left Ankle Sprain (2027-01-01, ORL@DET). Prior reporting (2026-12-29): Pi"
         },
         {
           "p": "Ugonna Onyenso",
+          "st": "OUT",
+          "team": "DET",
+          "note": "G League - Two-Way (2027-01-01, ORL@DET). Prior reporting (2026-12-30): Onyenso agreed to "
+        },
+        {
+          "p": "Elijah Harkless",
           "st": "GTD",
           "team": "DET",
-          "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday. The No. 53 overall pick"
+          "note": "G League - Two-Way (2027-01-01, ORL@DET)."
         }
       ],
       "lineups": {
@@ -954,9 +1020,9 @@
         },
         {
           "p": "Darius Garland",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAC",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-31, LAC@CLE). Prior reporting (2026-12-30): Ga"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-31, LAC@CLE)."
         },
         {
           "p": "Nick Martinelli",
@@ -966,39 +1032,45 @@
         },
         {
           "p": "Baba Miller",
-          "st": "GTD",
+          "st": "OUT",
           "team": "LAC",
           "note": "Injury/Illness - Right Foot Injury Management (2026-12-31, LAC@CLE). Prior reporting (2026"
         },
         {
           "p": "Keaton Wagler",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAC",
-          "note": "Injury/Illness - Left Shoulder Soreness (2026-12-31, LAC@CLE). Prior reporting (2026-12-30"
+          "note": "Injury/Illness - Left Shoulder Soreness (2026-12-31, LAC@CLE)."
         },
         {
           "p": "Trayce Jackson-Davis",
           "st": "OUT",
           "team": "TOR",
-          "note": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jaco"
+          "note": "Injury/Illness - Left Ankle Sprain (2027-01-01, LAC@TOR). Prior reporting (2026-12-27): Ja"
         },
         {
           "p": "Kawhi Leonard",
           "st": "OUT",
           "team": "TOR",
-          "note": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthro"
+          "note": "Injury/Illness - Left Knee Surgery (2027-01-01, LAC@TOR). Prior reporting (2026-12-17): Le"
         },
         {
           "p": "Scottie Barnes",
           "st": "OUT",
           "team": "TOR",
-          "note": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play p"
+          "note": "Injury/Illness - Right Knee Strain (2027-01-01, LAC@TOR). Prior reporting (2026-12-28): Ba"
         },
         {
           "p": "Immanuel Quickley",
           "st": "GTD",
           "team": "TOR",
-          "note": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.c"
+          "note": "Injury/Illness - Right Finger Sprain (2027-01-01, LAC@TOR). Prior reporting (2026-12-31): "
+        },
+        {
+          "p": "Jakob Poeltl",
+          "st": "GTD",
+          "team": "TOR",
+          "note": "Injury/Illness - Right Rib Contusion (2027-01-01, LAC@TOR). Prior reporting (2026-12-31): "
         }
       ],
       "lineups": {
@@ -1112,7 +1184,7 @@
           "p": "Dereck Lively II",
           "st": "OUT",
           "team": "DAL",
-          "note": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday. Lively is inching"
+          "note": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday. Lively was i"
         },
         {
           "p": "Jett Howard",
@@ -1130,7 +1202,7 @@
           "p": "Kyrie Irving",
           "st": "OUT",
           "team": "DAL",
-          "note": "Irving (left knee injury management) is out for Tuesday's game against the Heat. Head coac"
+          "note": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas M"
         },
         {
           "p": "Tobi Lawal",
@@ -1142,7 +1214,7 @@
           "p": "Cooper Flagg",
           "st": "GTD",
           "team": "DAL",
-          "note": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three stea"
+          "note": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his ri"
         },
         {
           "p": "Tari Eason",
@@ -1224,6 +1296,18 @@
           "st": "GTD",
           "team": "UTA",
           "note": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks. Hayes will miss h"
+        },
+        {
+          "p": "Harrison Ingram",
+          "st": "GTD",
+          "team": "UTA",
+          "note": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac"
+        },
+        {
+          "p": "Chucky Hepburn",
+          "st": "GTD",
+          "team": "UTA",
+          "note": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun. Jam"
         }
       ],
       "lineups": {
@@ -1286,31 +1370,19 @@
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-29)"
+          "note": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual "
         },
         {
           "p": "Coby White",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Groin Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-29): Wh"
-        },
-        {
-          "p": "Michael Ajayi",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-31, SAS@CHA)."
-        },
-        {
-          "p": "PJ Hall",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-31, SAS@CHA)."
+          "note": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte"
         },
         {
           "p": "Grant Williams",
           "st": "OUT",
           "team": "CHA",
-          "note": "Personal Reasons (2026-12-31, SAS@CHA). Prior reporting (2026-12-31): Williams (personal) "
+          "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs. Williams wil"
         }
       ],
       "lineups": {
@@ -1343,19 +1415,31 @@
           "p": "Miles McBride",
           "st": "OUT",
           "team": "NYK",
-          "note": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game r"
+          "note": "Injury/Illness - Left Athletic Pubalgia (2026-12-31, NYK@PHX). Prior reporting (2026-12-31"
         },
         {
           "p": "Mohamed Diawara",
           "st": "OUT",
           "team": "NYK",
-          "note": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz. Diawara is set to"
+          "note": "Injury/Illness - Left Calf Strain (2026-12-31, NYK@PHX). Prior reporting (2026-12-30): Dia"
         },
         {
-          "p": "Tyler Nickel",
+          "p": "OG Anunoby",
+          "st": "OUT",
+          "team": "NYK",
+          "note": "Injury/Illness - Left Toe Sprain (2026-12-31, NYK@PHX). Prior reporting (2026-12-31): Anun"
+        },
+        {
+          "p": "Jalen Brunson",
           "st": "GTD",
           "team": "NYK",
-          "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 mi"
+          "note": "Injury/Illness - Right Cervical Compression (2026-12-31, NYK@PHX). Prior reporting (2026-1"
+        },
+        {
+          "p": "Landry Shamet",
+          "st": "OUT",
+          "team": "NYK",
+          "note": "Injury/Illness - Right Calf Injury Recovery (2026-12-31, NYK@PHX). Prior reporting (2026-1"
         },
         {
           "p": "Trevon Brazile",
@@ -1464,9 +1548,9 @@
         },
         {
           "p": "T.J. McConnell",
-          "st": "GTD",
+          "st": "AVA",
           "team": "IND",
-          "note": "Injury/Illness - Left Hamstring Injury Management (2026-12-31, ORL@IND). Prior reporting ("
+          "note": "Injury/Illness - Left Hamstring Injury Management (2026-12-31, ORL@IND)."
         }
       ],
       "lineups": {
@@ -1508,16 +1592,58 @@
           "note": "G League - Two-Way (2026-12-31, MIA@OKC)."
         },
         {
+          "p": "Tim Hardaway Jr.",
+          "st": "GTD",
+          "team": "MIA",
+          "note": "Injury/Illness - Head illness (2026-12-31, MIA@OKC). Prior reporting (2026-12-31): Hardawa"
+        },
+        {
           "p": "Saddiq Bey",
           "st": "GTD",
           "team": "NOP",
-          "note": "Bey (illness) has been ruled out for Wednesday's game against Detroit. Bey will miss his f"
+          "note": "Injury/Illness - Illness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Bey (illness"
         },
         {
           "p": "Michael Porter Jr.",
           "st": "GTD",
           "team": "NOP",
-          "note": "Porter (illness) has been ruled out for Wednesday's game against the Pistons. Porter will "
+          "note": "Injury/Illness - Illness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Porter (illn"
+        },
+        {
+          "p": "Malik Dia",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "G League - Two-Way (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "AJ Johnson",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "G League - On Assignment (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "Herbert Jones",
+          "st": "GTD",
+          "team": "NOP",
+          "note": "Injury/Illness - Right Ankle Soreness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31):"
+        },
+        {
+          "p": "Jaron Pierre Jr.",
+          "st": "GTD",
+          "team": "NOP",
+          "note": "G League - Two-Way (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "Julian Reese",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "G League - Two-Way (2026-12-31, LAL@NOP)."
+        },
+        {
+          "p": "Zion Williamson",
+          "st": "OUT",
+          "team": "NOP",
+          "note": "Injury/Illness - Lower Back Pain (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Will"
         }
       ],
       "lineups": {
@@ -1550,7 +1676,7 @@
           "p": "Dereck Lively II",
           "st": "OUT",
           "team": "DAL",
-          "note": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday. Lively is inching"
+          "note": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday. Lively was i"
         },
         {
           "p": "Jett Howard",
@@ -1568,7 +1694,7 @@
           "p": "Kyrie Irving",
           "st": "OUT",
           "team": "DAL",
-          "note": "Irving (left knee injury management) is out for Tuesday's game against the Heat. Head coac"
+          "note": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas M"
         },
         {
           "p": "Tobi Lawal",
@@ -1580,7 +1706,7 @@
           "p": "Cooper Flagg",
           "st": "GTD",
           "team": "DAL",
-          "note": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three stea"
+          "note": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his ri"
         },
         {
           "p": "Henri Veesaar",
@@ -1614,21 +1740,27 @@
         },
         {
           "p": "Rafael Castro",
-          "st": "GTD",
+          "st": "AVA",
           "team": "ATL",
           "note": "G League - Two-Way (2026-12-31, MIL@ATL)."
         },
         {
           "p": "RayJ Dennis",
-          "st": "GTD",
+          "st": "AVA",
           "team": "ATL",
           "note": "G League - Two-Way (2026-12-31, MIL@ATL)."
         },
         {
           "p": "Jalen Wilson",
-          "st": "GTD",
+          "st": "AVA",
           "team": "ATL",
           "note": "G League - Two-Way (2026-12-31, MIL@ATL)."
+        },
+        {
+          "p": "Jock Landale",
+          "st": "OUT",
+          "team": "ATL",
+          "note": "Injury/Illness - Left Knee Inflammation (2026-12-31, MIL@ATL). Prior reporting (2026-12-31"
         }
       ],
       "lineups": {
@@ -1659,9 +1791,9 @@
       "injuries": [
         {
           "p": "Cameron Carr",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAL",
-          "note": "Injury/Illness - Right Hip Contusion (2026-12-31, LAL@NOP). Prior reporting (2026-12-30): "
+          "note": "Injury/Illness - Right Hip Contusion (2026-12-31, LAL@NOP)."
         },
         {
           "p": "Quentin Grimes",
@@ -1676,10 +1808,22 @@
           "note": "Injury/Illness - Face Mask (2026-12-31, LAL@NOP)."
         },
         {
+          "p": "Walker Kessler",
+          "st": "GTD",
+          "team": "LAL",
+          "note": "Injury/Illness - Illness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Kessler (ill"
+        },
+        {
           "p": "Jalen Smith",
           "st": "OUT",
           "team": "CHI",
           "note": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network repo"
+        },
+        {
+          "p": "Tobe Awaka",
+          "st": "GTD",
+          "team": "CHI",
+          "note": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons. Awaka has appeared "
         }
       ],
       "lineups": {
@@ -1731,6 +1875,18 @@
           "st": "GTD",
           "team": "UTA",
           "note": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks. Hayes will miss h"
+        },
+        {
+          "p": "Harrison Ingram",
+          "st": "GTD",
+          "team": "UTA",
+          "note": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac"
+        },
+        {
+          "p": "Chucky Hepburn",
+          "st": "GTD",
+          "team": "UTA",
+          "note": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun. Jam"
         },
         {
           "p": "Cason Wallace",
@@ -1845,7 +2001,7 @@
         },
         {
           "p": "Brandin Podziemski",
-          "st": "GTD",
+          "st": "OUT",
           "team": "GSW",
           "note": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3P"
         }
@@ -1884,9 +2040,9 @@
         },
         {
           "p": "Keegan Murray",
-          "st": "GTD",
+          "st": "AVA",
           "team": "SAC",
-          "note": "Injury/Illness - Left Ankle Injury Management (2026-12-31, BKN@SAC). Prior reporting (2026"
+          "note": "Injury/Illness - Left Ankle Injury Management (2026-12-31, BKN@SAC)."
         },
         {
           "p": "Leaky Black",
@@ -1902,19 +2058,19 @@
         },
         {
           "p": "De'Andre Hunter",
-          "st": "GTD",
+          "st": "OUT",
           "team": "SAC",
           "note": "Injury/Illness - Right Hip Soreness / Tightness (2026-12-31, BKN@SAC). Prior reporting (20"
         },
         {
           "p": "Jonathan Mogbo",
-          "st": "OUT",
+          "st": "AVA",
           "team": "SAC",
           "note": "G League - Two-Way (2026-12-31, BKN@SAC)."
         },
         {
           "p": "Sean Pedulla",
-          "st": "OUT",
+          "st": "AVA",
           "team": "SAC",
           "note": "G League - Two-Way (2026-12-31, BKN@SAC)."
         },
@@ -1922,19 +2078,19 @@
           "p": "Mark Williams",
           "st": "OUT",
           "team": "PHX",
-          "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will "
+          "note": "Injury/Illness - Left Shoulder Surgery (2026-12-31, NYK@PHX). Prior reporting (2026-09-11)"
         },
         {
           "p": "Koa Peat",
           "st": "OUT",
           "team": "PHX",
-          "note": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers. Peat has"
+          "note": "Injury/Illness - Left Ankle Boney Edema (2026-12-31, NYK@PHX). Prior reporting (2026-12-30"
         },
         {
           "p": "Dillon Brooks",
           "st": "OUT",
           "team": "PHX",
-          "note": "Brooks (knee) is out for Wednesday's game against the 76ers. The Suns have not provided an"
+          "note": "Injury/Illness - Left Knee Tendon Strain (2026-12-31, NYK@PHX). Prior reporting (2026-12-3"
         }
       ],
       "lineups": {
@@ -2018,25 +2174,31 @@
           "p": "Taurean Prince",
           "st": "OUT",
           "team": "DET",
-          "note": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers. Prince hasn'"
+          "note": "Injury/Illness - Right Knee Arthroscopy (2027-01-01, ORL@DET). Prior reporting (2026-12-27"
         },
         {
           "p": "Cade Cunningham",
           "st": "OUT",
           "team": "DET",
-          "note": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be u"
+          "note": "Injury/Illness - Right Knee Tendinopathy (2027-01-01, ORL@DET). Prior reporting (2026-12-2"
         },
         {
           "p": "John Collins",
           "st": "OUT",
           "team": "DET",
-          "note": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more "
+          "note": "Injury/Illness - Left Ankle Sprain (2027-01-01, ORL@DET). Prior reporting (2026-12-29): Pi"
         },
         {
           "p": "Ugonna Onyenso",
+          "st": "OUT",
+          "team": "DET",
+          "note": "G League - Two-Way (2027-01-01, ORL@DET). Prior reporting (2026-12-30): Onyenso agreed to "
+        },
+        {
+          "p": "Elijah Harkless",
           "st": "GTD",
           "team": "DET",
-          "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday. The No. 53 overall pick"
+          "note": "G League - Two-Way (2027-01-01, ORL@DET)."
         },
         {
           "p": "Trevon Brazile",
@@ -2093,31 +2255,19 @@
           "p": "Kon Knueppel",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-29)"
+          "note": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual "
         },
         {
           "p": "Coby White",
           "st": "OUT",
           "team": "CHA",
-          "note": "Injury/Illness - Left Groin Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-29): Wh"
-        },
-        {
-          "p": "Michael Ajayi",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-31, SAS@CHA)."
-        },
-        {
-          "p": "PJ Hall",
-          "st": "OUT",
-          "team": "CHA",
-          "note": "G League - Two-Way (2026-12-31, SAS@CHA)."
+          "note": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte"
         },
         {
           "p": "Grant Williams",
           "st": "OUT",
           "team": "CHA",
-          "note": "Personal Reasons (2026-12-31, SAS@CHA). Prior reporting (2026-12-31): Williams (personal) "
+          "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs. Williams wil"
         },
         {
           "p": "Myles Turner",
@@ -2283,9 +2433,9 @@
       "injuries": [
         {
           "p": "Cameron Carr",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAL",
-          "note": "Injury/Illness - Right Hip Contusion (2026-12-31, LAL@NOP). Prior reporting (2026-12-30): "
+          "note": "Injury/Illness - Right Hip Contusion (2026-12-31, LAL@NOP)."
         },
         {
           "p": "Quentin Grimes",
@@ -2300,28 +2450,40 @@
           "note": "Injury/Illness - Face Mask (2026-12-31, LAL@NOP)."
         },
         {
+          "p": "Walker Kessler",
+          "st": "GTD",
+          "team": "LAL",
+          "note": "Injury/Illness - Illness (2026-12-31, LAL@NOP). Prior reporting (2026-12-31): Kessler (ill"
+        },
+        {
           "p": "Trayce Jackson-Davis",
           "st": "OUT",
           "team": "TOR",
-          "note": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jaco"
+          "note": "Injury/Illness - Left Ankle Sprain (2027-01-01, LAC@TOR). Prior reporting (2026-12-27): Ja"
         },
         {
           "p": "Kawhi Leonard",
           "st": "OUT",
           "team": "TOR",
-          "note": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthro"
+          "note": "Injury/Illness - Left Knee Surgery (2027-01-01, LAC@TOR). Prior reporting (2026-12-17): Le"
         },
         {
           "p": "Scottie Barnes",
           "st": "OUT",
           "team": "TOR",
-          "note": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play p"
+          "note": "Injury/Illness - Right Knee Strain (2027-01-01, LAC@TOR). Prior reporting (2026-12-28): Ba"
         },
         {
           "p": "Immanuel Quickley",
           "st": "GTD",
           "team": "TOR",
-          "note": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.c"
+          "note": "Injury/Illness - Right Finger Sprain (2027-01-01, LAC@TOR). Prior reporting (2026-12-31): "
+        },
+        {
+          "p": "Jakob Poeltl",
+          "st": "GTD",
+          "team": "TOR",
+          "note": "Injury/Illness - Right Rib Contusion (2027-01-01, LAC@TOR). Prior reporting (2026-12-31): "
         }
       ],
       "lineups": {
@@ -2364,9 +2526,9 @@
         },
         {
           "p": "Darius Garland",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAC",
-          "note": "Injury/Illness - Left Ankle Sprain (2026-12-31, LAC@CLE). Prior reporting (2026-12-30): Ga"
+          "note": "Injury/Illness - Left Ankle Sprain (2026-12-31, LAC@CLE)."
         },
         {
           "p": "Nick Martinelli",
@@ -2376,15 +2538,15 @@
         },
         {
           "p": "Baba Miller",
-          "st": "GTD",
+          "st": "OUT",
           "team": "LAC",
           "note": "Injury/Illness - Right Foot Injury Management (2026-12-31, LAC@CLE). Prior reporting (2026"
         },
         {
           "p": "Keaton Wagler",
-          "st": "GTD",
+          "st": "AVA",
           "team": "LAC",
-          "note": "Injury/Illness - Left Shoulder Soreness (2026-12-31, LAC@CLE). Prior reporting (2026-12-30"
+          "note": "Injury/Illness - Left Shoulder Soreness (2026-12-31, LAC@CLE)."
         },
         {
           "p": "Tristan Vukcevic",
@@ -2421,12 +2583,6 @@
           "st": "OUT",
           "team": "WAS",
           "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to t"
-        },
-        {
-          "p": "Felix Okpara",
-          "st": "GTD",
-          "team": "WAS",
-          "note": "Okpara (illness) is available for Friday's game against Toronto. Okpara will shed his ques"
         },
         {
           "p": "Kristaps Porzingis",
@@ -2552,19 +2708,25 @@
           "p": "Jayden Quaintance",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Knee Surgery (2026-12-31, SAS@CHA). Prior reporting (2026-12-30): Q"
+          "note": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets. Qu"
         },
         {
           "p": "Keldon Johnson",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-30"
+          "note": "Johnson (hamstring) won't play Thursday against the Hornets. Thursday will mark Johnson's "
         },
         {
           "p": "De'Aaron Fox",
           "st": "OUT",
           "team": "SAS",
-          "note": "Injury/Illness - Right Hamstring Strain (2026-12-31, SAS@CHA). Prior reporting (2026-12-14"
+          "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of E"
+        },
+        {
+          "p": "Maliq Brown",
+          "st": "GTD",
+          "team": "SAS",
+          "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes o"
         },
         {
           "p": "Anthony Edwards",
@@ -2637,9 +2799,9 @@
         },
         {
           "p": "Keegan Murray",
-          "st": "GTD",
+          "st": "AVA",
           "team": "SAC",
-          "note": "Injury/Illness - Left Ankle Injury Management (2026-12-31, BKN@SAC). Prior reporting (2026"
+          "note": "Injury/Illness - Left Ankle Injury Management (2026-12-31, BKN@SAC)."
         },
         {
           "p": "Leaky Black",
@@ -2655,19 +2817,19 @@
         },
         {
           "p": "De'Andre Hunter",
-          "st": "GTD",
+          "st": "OUT",
           "team": "SAC",
           "note": "Injury/Illness - Right Hip Soreness / Tightness (2026-12-31, BKN@SAC). Prior reporting (20"
         },
         {
           "p": "Jonathan Mogbo",
-          "st": "OUT",
+          "st": "AVA",
           "team": "SAC",
           "note": "G League - Two-Way (2026-12-31, BKN@SAC)."
         },
         {
           "p": "Sean Pedulla",
-          "st": "OUT",
+          "st": "AVA",
           "team": "SAC",
           "note": "G League - Two-Way (2026-12-31, BKN@SAC)."
         },
