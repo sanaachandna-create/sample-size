@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T23:28:48+00:00",
+  "updated": "2027-01-01T06:40:47+00:00",
   "season": 2026,
-  "leaguePPG": 112.4,
+  "leaguePPG": 112.5,
   "error": null,
   "oddsError": null,
-  "gameCount": 5,
+  "gameCount": 6,
   "model": {
     "DET": {
       "gp": 33,
@@ -21,11 +21,11 @@
       "oppg": 103.6
     },
     "NYK": {
-      "gp": 33,
-      "pf": 3597,
-      "pa": 3528,
-      "ppg": 109.0,
-      "oppg": 106.9
+      "gp": 34,
+      "pf": 3699,
+      "pa": 3649,
+      "ppg": 108.8,
+      "oppg": 107.3
     },
     "PHI": {
       "gp": 34,
@@ -42,30 +42,30 @@
       "oppg": 104.3
     },
     "OKC": {
-      "gp": 33,
-      "pf": 3746,
-      "pa": 3638,
+      "gp": 34,
+      "pf": 3860,
+      "pa": 3747,
       "ppg": 113.5,
       "oppg": 110.2
     },
     "MIA": {
-      "gp": 33,
-      "pf": 3862,
-      "pa": 3878,
-      "ppg": 117.0,
-      "oppg": 117.5
+      "gp": 34,
+      "pf": 3971,
+      "pa": 3992,
+      "ppg": 116.8,
+      "oppg": 117.4
     },
     "MIN": {
-      "gp": 34,
-      "pf": 3906,
-      "pa": 3682,
+      "gp": 35,
+      "pf": 4020,
+      "pa": 3805,
       "ppg": 114.9,
-      "oppg": 108.3
+      "oppg": 108.7
     },
     "LAL": {
-      "gp": 33,
-      "pf": 3859,
-      "pa": 3709,
+      "gp": 34,
+      "pf": 3975,
+      "pa": 3820,
       "ppg": 116.9,
       "oppg": 112.4
     },
@@ -105,11 +105,11 @@
       "oppg": 119.8
     },
     "BKN": {
-      "gp": 33,
-      "pf": 3632,
-      "pa": 3782,
-      "ppg": 110.1,
-      "oppg": 114.6
+      "gp": 34,
+      "pf": 3761,
+      "pa": 3887,
+      "ppg": 110.6,
+      "oppg": 114.3
     },
     "CHA": {
       "gp": 33,
@@ -147,11 +147,11 @@
       "oppg": 117.3
     },
     "NOP": {
-      "gp": 35,
-      "pf": 3897,
-      "pa": 4132,
+      "gp": 36,
+      "pf": 4008,
+      "pa": 4248,
       "ppg": 111.3,
-      "oppg": 118.1
+      "oppg": 118.0
     },
     "IND": {
       "gp": 34,
@@ -182,11 +182,11 @@
       "oppg": 110.8
     },
     "PHX": {
-      "gp": 33,
-      "pf": 3703,
-      "pa": 3749,
-      "ppg": 112.2,
-      "oppg": 113.6
+      "gp": 34,
+      "pf": 3824,
+      "pa": 3851,
+      "ppg": 112.5,
+      "oppg": 113.3
     },
     "LAC": {
       "gp": 33,
@@ -196,11 +196,11 @@
       "oppg": 116.8
     },
     "SAC": {
-      "gp": 31,
-      "pf": 3299,
-      "pa": 3693,
+      "gp": 32,
+      "pf": 3404,
+      "pa": 3822,
       "ppg": 106.4,
-      "oppg": 119.1
+      "oppg": 119.4
     },
     "CLE": {
       "gp": 34,
@@ -210,103 +210,121 @@
       "oppg": 117.1
     },
     "DEN": {
-      "gp": 31,
-      "pf": 3593,
-      "pa": 3539,
-      "ppg": 115.9,
+      "gp": 32,
+      "pf": 3716,
+      "pa": 3653,
+      "ppg": 116.1,
       "oppg": 114.2
     }
   },
   "games": [
     {
-      "ha": "DEN",
-      "hh": "MIN",
-      "away": "Denver Nuggets",
-      "home": "Minnesota Timberwolves",
-      "mktTotal": 233.5,
-      "mktSpreadHome": 9.0,
-      "mlHome": null,
-      "mlAway": null,
-      "myTotal": 228.4,
-      "mySpreadHome": -7.6,
-      "totalLean": "UNDER",
-      "totalEdge": -5.1,
-      "spreadLean": "MIN",
-      "spreadEdge": 16.6,
+      "ha": "SAS",
+      "hh": "WAS",
+      "away": "San Antonio Spurs",
+      "home": "Washington Wizards",
+      "mktTotal": 217.5,
+      "mktSpreadHome": 12.5,
+      "mlHome": 523,
+      "mlAway": -760,
+      "myTotal": 218.4,
+      "mySpreadHome": 14.0,
+      "totalLean": "OVER",
+      "totalEdge": 0.9,
+      "spreadLean": "SAS",
+      "spreadEdge": -1.5,
       "gpH": 34,
+      "gpA": 37
+    },
+    {
+      "ha": "ORL",
+      "hh": "DET",
+      "away": "Orlando Magic",
+      "home": "Detroit Pistons",
+      "mktTotal": 209.5,
+      "mktSpreadHome": -7.5,
+      "mlHome": -252,
+      "mlAway": 210,
+      "myTotal": 211.0,
+      "mySpreadHome": -4.8,
+      "totalLean": "OVER",
+      "totalEdge": 1.5,
+      "spreadLean": "ORL",
+      "spreadEdge": -2.7,
+      "gpH": 33,
+      "gpA": 33
+    },
+    {
+      "ha": "LAC",
+      "hh": "TOR",
+      "away": "Los Angeles Clippers",
+      "home": "Toronto Raptors",
+      "mktTotal": 217.5,
+      "mktSpreadHome": -8.5,
+      "mlHome": -335,
+      "mlAway": 261,
+      "myTotal": 222.2,
+      "mySpreadHome": -9.6,
+      "totalLean": "OVER",
+      "totalEdge": 4.7,
+      "spreadLean": "TOR",
+      "spreadEdge": 1.1,
+      "gpH": 33,
+      "gpA": 33
+    },
+    {
+      "ha": "PHI",
+      "hh": "MIL",
+      "away": "Philadelphia 76ers",
+      "home": "Milwaukee Bucks",
+      "mktTotal": 226.5,
+      "mktSpreadHome": 11.5,
+      "mlHome": 446,
+      "mlAway": -600,
+      "myTotal": 226.9,
+      "mySpreadHome": 8.5,
+      "totalLean": "OVER",
+      "totalEdge": 0.4,
+      "spreadLean": "MIL",
+      "spreadEdge": 3.0,
+      "gpH": 35,
+      "gpA": 34
+    },
+    {
+      "ha": "DAL",
+      "hh": "HOU",
+      "away": "Dallas Mavericks",
+      "home": "Houston Rockets",
+      "mktTotal": 220.5,
+      "mktSpreadHome": -15.0,
+      "mlHome": -875,
+      "mlAway": 592,
+      "myTotal": 227.9,
+      "mySpreadHome": -6.7,
+      "totalLean": "OVER",
+      "totalEdge": 7.4,
+      "spreadLean": "DAL",
+      "spreadEdge": -8.3,
+      "gpH": 33,
       "gpA": 31
     },
     {
-      "ha": "BKN",
-      "hh": "SAC",
-      "away": "Brooklyn Nets",
-      "home": "Sacramento Kings",
-      "mktTotal": 222.0,
-      "mktSpreadHome": 3.8,
-      "mlHome": 136,
-      "mlAway": -177,
-      "myTotal": 225.1,
-      "mySpreadHome": 5.7,
-      "totalLean": "OVER",
-      "totalEdge": 3.1,
-      "spreadLean": "BKN",
-      "spreadEdge": -1.9,
-      "gpH": 31,
-      "gpA": 33
-    },
-    {
-      "ha": "LAL",
-      "hh": "NOP",
-      "away": "Los Angeles Lakers",
-      "home": "New Orleans Pelicans",
-      "mktTotal": 226.5,
-      "mktSpreadHome": 10.5,
-      "mlHome": 393,
-      "mlAway": -524,
-      "myTotal": 234.1,
-      "mySpreadHome": 9.0,
-      "totalLean": "OVER",
-      "totalEdge": 7.6,
-      "spreadLean": "NOP",
-      "spreadEdge": 1.5,
-      "gpH": 35,
-      "gpA": 33
-    },
-    {
-      "ha": "MIA",
-      "hh": "OKC",
-      "away": "Miami Heat",
-      "home": "Oklahoma City Thunder",
-      "mktTotal": 226.5,
-      "mktSpreadHome": -2.5,
-      "mlHome": -132,
-      "mlAway": 110,
-      "myTotal": 233.4,
-      "mySpreadHome": -6.4,
-      "totalLean": "OVER",
-      "totalEdge": 6.9,
-      "spreadLean": "OKC",
-      "spreadEdge": 3.9,
-      "gpH": 33,
-      "gpA": 33
-    },
-    {
-      "ha": "NYK",
-      "hh": "PHX",
-      "away": "New York Knicks",
-      "home": "Phoenix Suns",
-      "mktTotal": 212.5,
-      "mktSpreadHome": -1.5,
-      "mlHome": -130,
-      "mlAway": 110,
-      "myTotal": 216.9,
-      "mySpreadHome": 1.0,
-      "totalLean": "OVER",
-      "totalEdge": 4.4,
-      "spreadLean": "NYK",
-      "spreadEdge": -2.5,
-      "gpH": 33,
-      "gpA": 33
+      "ha": "BOS",
+      "hh": "UTA",
+      "away": "Boston Celtics",
+      "home": "Utah Jazz",
+      "mktTotal": 224.5,
+      "mktSpreadHome": 7.5,
+      "mlHome": 246,
+      "mlAway": -304,
+      "myTotal": 221.9,
+      "mySpreadHome": 13.7,
+      "totalLean": "UNDER",
+      "totalEdge": -2.6,
+      "spreadLean": "BOS",
+      "spreadEdge": -6.2,
+      "gpH": 34,
+      "gpA": 34
     }
   ]
 }
