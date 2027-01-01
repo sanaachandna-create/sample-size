@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:17:03+00:00",
+  "updated": "2027-01-01T17:30:16+00:00",
   "season": 2026,
   "label": "2026-27",
   "error": null,
@@ -20,30 +20,30 @@
     },
     {
       "r": 3,
+      "ab": "ATL",
+      "nm": "Hawks",
+      "w": 20,
+      "l": 13
+    },
+    {
+      "r": 4,
       "ab": "DET",
       "nm": "Pistons",
       "w": 20,
       "l": 13
     },
     {
-      "r": 4,
+      "r": 5,
       "ab": "MIA",
       "nm": "Heat",
       "w": 20,
-      "l": 13
-    },
-    {
-      "r": 5,
-      "ab": "ATL",
-      "nm": "Hawks",
-      "w": 19,
-      "l": 13
+      "l": 14
     },
     {
       "r": 6,
       "ab": "ORL",
       "nm": "Magic",
-      "w": 17,
+      "w": 18,
       "l": 15
     },
     {
@@ -51,13 +51,13 @@
       "ab": "NYK",
       "nm": "Knicks",
       "w": 17,
-      "l": 16
+      "l": 17
     },
     {
       "r": 8,
       "ab": "CLE",
       "nm": "Cavaliers",
-      "w": 15,
+      "w": 16,
       "l": 18
     },
     {
@@ -65,14 +65,14 @@
       "ab": "IND",
       "nm": "Pacers",
       "w": 15,
-      "l": 18
+      "l": 19
     },
     {
       "r": 10,
       "ab": "CHA",
       "nm": "Hornets",
       "w": 14,
-      "l": 18
+      "l": 19
     },
     {
       "r": 11,
@@ -92,7 +92,7 @@
       "r": 13,
       "ab": "BKN",
       "nm": "Nets",
-      "w": 12,
+      "w": 13,
       "l": 21
     },
     {
@@ -107,7 +107,7 @@
       "ab": "MIL",
       "nm": "Bucks",
       "w": 5,
-      "l": 29
+      "l": 30
     }
   ],
   "west": [
@@ -115,14 +115,14 @@
       "r": 1,
       "ab": "SAS",
       "nm": "Spurs",
-      "w": 29,
+      "w": 30,
       "l": 7
     },
     {
       "r": 2,
       "ab": "LAL",
       "nm": "Lakers",
-      "w": 25,
+      "w": 26,
       "l": 8
     },
     {
@@ -134,22 +134,22 @@
     },
     {
       "r": 4,
-      "ab": "MIN",
-      "nm": "Timberwolves",
-      "w": 22,
-      "l": 12
-    },
-    {
-      "r": 5,
       "ab": "DAL",
       "nm": "Mavericks",
       "w": 20,
       "l": 11
     },
     {
-      "r": 6,
+      "r": 5,
       "ab": "MEM",
       "nm": "Grizzlies",
+      "w": 22,
+      "l": 13
+    },
+    {
+      "r": 6,
+      "ab": "MIN",
+      "nm": "Timberwolves",
       "w": 22,
       "l": 13
     },
@@ -157,14 +157,14 @@
       "r": 7,
       "ab": "DEN",
       "nm": "Nuggets",
-      "w": 18,
+      "w": 19,
       "l": 13
     },
     {
       "r": 8,
       "ab": "OKC",
       "nm": "Thunder",
-      "w": 19,
+      "w": 20,
       "l": 14
     },
     {
@@ -178,7 +178,7 @@
       "r": 10,
       "ab": "PHX",
       "nm": "Suns",
-      "w": 17,
+      "w": 18,
       "l": 16
     },
     {
@@ -200,21 +200,21 @@
       "ab": "NOP",
       "nm": "Pelicans",
       "w": 8,
-      "l": 27
+      "l": 28
     },
     {
       "r": 14,
       "ab": "LAC",
       "nm": "Clippers",
       "w": 6,
-      "l": 26
+      "l": 27
     },
     {
       "r": 15,
       "ab": "SAC",
       "nm": "Kings",
       "w": 4,
-      "l": 27
+      "l": 28
     }
   ],
   "byTeam": {
@@ -230,51 +230,51 @@
       "seed": 2,
       "conf": "East"
     },
-    "DET": {
+    "ATL": {
       "w": 20,
       "l": 13,
       "seed": 3,
       "conf": "East"
     },
-    "MIA": {
+    "DET": {
       "w": 20,
       "l": 13,
       "seed": 4,
       "conf": "East"
     },
-    "ATL": {
-      "w": 19,
-      "l": 13,
+    "MIA": {
+      "w": 20,
+      "l": 14,
       "seed": 5,
       "conf": "East"
     },
     "ORL": {
-      "w": 17,
+      "w": 18,
       "l": 15,
       "seed": 6,
       "conf": "East"
     },
     "NYK": {
       "w": 17,
-      "l": 16,
+      "l": 17,
       "seed": 7,
       "conf": "East"
     },
     "CLE": {
-      "w": 15,
+      "w": 16,
       "l": 18,
       "seed": 8,
       "conf": "East"
     },
     "IND": {
       "w": 15,
-      "l": 18,
+      "l": 19,
       "seed": 9,
       "conf": "East"
     },
     "CHA": {
       "w": 14,
-      "l": 18,
+      "l": 19,
       "seed": 10,
       "conf": "East"
     },
@@ -291,7 +291,7 @@
       "conf": "East"
     },
     "BKN": {
-      "w": 12,
+      "w": 13,
       "l": 21,
       "seed": 13,
       "conf": "East"
@@ -304,18 +304,18 @@
     },
     "MIL": {
       "w": 5,
-      "l": 29,
+      "l": 30,
       "seed": 15,
       "conf": "East"
     },
     "SAS": {
-      "w": 29,
+      "w": 30,
       "l": 7,
       "seed": 1,
       "conf": "West"
     },
     "LAL": {
-      "w": 25,
+      "w": 26,
       "l": 8,
       "seed": 2,
       "conf": "West"
@@ -326,32 +326,32 @@
       "seed": 3,
       "conf": "West"
     },
-    "MIN": {
-      "w": 22,
-      "l": 12,
-      "seed": 4,
-      "conf": "West"
-    },
     "DAL": {
       "w": 20,
       "l": 11,
-      "seed": 5,
+      "seed": 4,
       "conf": "West"
     },
     "MEM": {
+      "w": 22,
+      "l": 13,
+      "seed": 5,
+      "conf": "West"
+    },
+    "MIN": {
       "w": 22,
       "l": 13,
       "seed": 6,
       "conf": "West"
     },
     "DEN": {
-      "w": 18,
+      "w": 19,
       "l": 13,
       "seed": 7,
       "conf": "West"
     },
     "OKC": {
-      "w": 19,
+      "w": 20,
       "l": 14,
       "seed": 8,
       "conf": "West"
@@ -363,7 +363,7 @@
       "conf": "West"
     },
     "PHX": {
-      "w": 17,
+      "w": 18,
       "l": 16,
       "seed": 10,
       "conf": "West"
@@ -382,19 +382,19 @@
     },
     "NOP": {
       "w": 8,
-      "l": 27,
+      "l": 28,
       "seed": 13,
       "conf": "West"
     },
     "LAC": {
       "w": 6,
-      "l": 26,
+      "l": 27,
       "seed": 14,
       "conf": "West"
     },
     "SAC": {
       "w": 4,
-      "l": 27,
+      "l": 28,
       "seed": 15,
       "conf": "West"
     }
